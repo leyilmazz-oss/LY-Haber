@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T01:19+03:00",
+ "guncelleme": "2026-12-17T05:46+03:00",
  "piyasa": [
   {
    "ad": "BIST 100",
@@ -9,38 +9,38 @@
   },
   {
    "ad": "Dolar/TL",
-   "deger": "51,29",
-   "degisim": "+%0,57",
+   "deger": "51,30",
+   "degisim": "+%0,23",
    "yon": "up"
   },
   {
    "ad": "Euro/TL",
-   "deger": "54,82",
-   "degisim": "−%1,56",
+   "deger": "54,89",
+   "degisim": "−%0,43",
    "yon": "down"
   },
   {
    "ad": "Gram altın",
-   "deger": "6.063 ₺",
-   "degisim": "−%1,80",
+   "deger": "6.098 ₺",
+   "degisim": "−%1,24",
    "yon": "down"
   },
   {
    "ad": "Brent",
-   "deger": "84,89 $",
-   "degisim": "+%0,14",
+   "deger": "85,73 $",
+   "degisim": "+%1,13",
    "yon": "up"
   },
   {
    "ad": "Bitcoin",
-   "deger": "44.025 $",
-   "degisim": "−%2,59",
-   "yon": "down"
+   "deger": "44.875 $",
+   "degisim": "+%0,08",
+   "yon": "up"
   },
   {
    "ad": "Ethereum",
-   "deger": "1.351 $",
-   "degisim": "−%3,55",
+   "deger": "1.392 $",
+   "degisim": "−%0,46",
    "yon": "down"
   }
  ],
@@ -51,7 +51,124 @@
    "url": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-17-aralik-2026-1755874",
    "kaynak": "NTV",
    "kategori": "turkiye",
-   "zaman": "2026-12-17T01:00+03:00",
+   "zaman": "2026-12-17T05:30+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Otomobilden indi, bebek süsü verdiği yorganla dilendi",
+   "ozet": "İstanbul Sarıyer'de bir otomobilden indikten sonra kılık değiştirerek dilencilik yapan bir kadın zabıta tarafından yakalandı.",
+   "url": "https://www.ntv.com.tr/turkiye/otomobilden-indi-bebek-susu-verdigi-yorganla-dilendi-1755887",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-17T05:28+03:00",
+   "sektor": true
+  },
+  {
+   "baslik": "TSMC, Texas'ta 22,6 milyar dolarlık çip üretim tesisi yatırımı yapacağını duyurdu",
+   "ozet": "Tayvanlı çip şirketi TSMC, Texas'ta ABD hükümeti, eyalet ve yerel paydaşların desteğiyle ileri teknoloji yarı iletken üretim tesisi yatırımı yapacağını, bu proje için yaklaşık 22,6 milyar dolarlık sermaye harcaması öngörüldüğünü bildirdi.",
+   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/tsmc-texasta-22-6-milyar-dolarlik-cip-uretim-tesisi-yatirimi-yapacagini-duyurdu/4162090",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-17T05:18+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Trump, Amazon ve Microsoft'un \"Beyaz Saray Süper Zeka Mutabakatı\"nı imzalamasına izin verdi",
+   "ozet": "ABD Başkanı Donald Trump, Amazon ve Microsoft'un \"Beyaz Saray Süper Zeka Mutabakatı\"nı imzalamalarına izin verdiğini duyurdu.",
+   "url": "https://www.aa.com.tr/tr/dunya/trump-amazon-ve-microsoftun-beyaz-saray-super-zeka-mutabakatini-imzalamasina-izin-verdi/4162089",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-17T04:47+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Ankara'da gece saatlerinde soğuk hava etkili oldu",
+   "ozet": "Ankara genelinde gece saatlerinde etkili olan soğuk hava nedeniyle su birikintileri ve bazı parklardaki havuzlar dondu.",
+   "url": "https://www.aa.com.tr/tr/gundem/ankarada-gece-saatlerinde-soguk-hava-etkili-oldu/4162088",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-17T04:10+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Suudi Arabistan'ın doğu bölgesinde erken uyarı sistemi devreye alındı",
+   "ozet": "Suudi Arabistan Sivil Savunma Müdürlüğü, ülkenin doğu bölgesi için erken uyarı sisteminin devreye alındığını duyurdu.",
+   "url": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-dogu-bolgesinde-erken-uyari-sistemi-devreye-alindi/4162087",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-17T04:07+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Çinli oyun şirketleri 'para ve zırh' toplamaları için Afrikalı gençleri çalıştırıyor",
+   "ozet": "Son yıllarda Afrika genelinde çevrimiçi oyunların popülerliği hızla arttı. Artık bu oyunlar para kazanmanın da bir yolu haline geliyor. Ancak Afrika'daki bazı işletmelerde oyun sektöründeki sömürüyü yansıtan uygulamalara rastlanıyor.",
+   "url": "https://www.bbc.com/turkce/articles/c8vg22r0411ro?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Türkçe",
+   "kategori": "dunya",
+   "zaman": "2026-12-17T03:27+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Erdoğan-Trump görüşmesinden sonra F-35 süreci nasıl ilerleyecek?",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın ABD dönüşünde yaptığı açıklamalar, Ankara-Washington-Moskova hattında uzun süredir devam eden diplomatik görüşmelerin geldiği aşamayı göstermesi açısından önemli oldu. Peki süreç nasıl işleyecek, ABD yö",
+   "url": "https://www.bbc.com/turkce/articles/ckyvdrvlj5plo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Türkçe",
+   "kategori": "dunya",
+   "zaman": "2026-12-17T03:10+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "'Made in EU' süreci bitmedi: Türkiye lehine son dakika değişikliği olur mu?",
+   "ozet": "Avrupa Birliği'nin (AB) sanayi politikasını belirgin şekilde değiştirecek Sanayi Hızlandırma Yasası (IAA) ve onun odağındaki \"Made in EU\" konusunda son viraja yaklaşılıyor. Gelinen aşamada bu yasadan doğrudan etkilenecek Türkiye açısından t",
+   "url": "https://www.bbc.com/turkce/articles/ckx28qv33z8qo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Türkçe",
+   "kategori": "dunya",
+   "zaman": "2026-12-17T03:10+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Zelenski, Putin'in Moskova davetini reddetti",
+   "ozet": "Ukrayna Devlet Başkanı Volodimir Zelenski, Rusya Devlet Başkanı Vladimir Putin'in barış müzakereleri için Moskova'da görüşme davetini \"İşler böyle yürümüyor.\" diyerek reddetti.",
+   "url": "https://www.ntv.com.tr/dunya/zelenski-putinin-moskova-davetini-reddetti-1755882",
+   "kaynak": "NTV",
+   "kategori": "dunya",
+   "zaman": "2026-12-17T02:53+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Gazze'de sağanak ve sel nedeniyle yerinden edilmiş Filistinlilere ait yüzlerce çadır su altında kaldı",
+   "ozet": "İsrail ablukası altındaki Gazze Şeridi'nde etkili olan şiddetli yağış ve sel nedeniyle yerinden edilmiş Filistinlilerin kaldığı yüzlerce çadırın su altında kaldığı, onlarca çadırın ise sel sularına kapıldığı bildirildi.",
+   "url": "https://www.aa.com.tr/tr/dunya/gazzede-saganak-ve-sel-nedeniyle-yerinden-edilmis-filistinlilere-ait-yuzlerce-cadir-su-altinda-kaldi/4162075",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-17T02:43+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "AB yönetimi, Trump'ın Zelenskiy'nin barış istemediği yönündeki iddiasına karşı çıktı",
+   "ozet": "Avrupa Birliği (AB) yönetimi, ABD Başkanı Donald Trump'ın Ukrayna Devlet Başkanı Volodimir Zelenskiy'nin savaşı sona erdirmek için anlaşma yapmak istemediği yönündeki iddiasına karşı çıkarak Ukrayna'ya desteğini yineledi.",
+   "url": "https://www.aa.com.tr/tr/dunya/ab-yonetimi-trumpin-zelenskiynin-baris-istemedigi-yonundeki-iddiasina-karsi-cikti/4162074",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-17T02:42+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "BM Genel Kurulu, Filistin'in kendi kaderini tayin etme hakkını 9'a karşı 163 oyla kabul etti",
+   "ozet": "Birleşmiş Milletler (BM) Genel Kurulu, Filistin halkının kendi kaderini tayin etme, bağımsız olma ve kendi vatanında İsrail işgalinden uzak, özgür bir şekilde yaşama hakkıyla ilgili karar tasarısını 9'a karşı 163 oyla kabul etti.",
+   "url": "https://www.aa.com.tr/tr/dunya/bm-genel-kurulu-filistinin-kendi-kaderini-tayin-etme-hakkini-9a-karsi-163-oyla-kabul-etti/4162061",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-17T01:49+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "ABD'de sağlık harcamaları 2025'te 5,7 trilyon dolara yükseldi",
+   "ozet": "ABD Medicare ve Medicaid Hizmetleri Merkezleri (CMS), ülkedeki ulusal sağlık harcamalarının 2025'te yüzde 7,6 artarak 5,7 trilyon dolara ulaştığını bildirdi.",
+   "url": "https://www.aa.com.tr/tr/dunya/abdde-saglik-harcamalari-2025te-5-7-trilyon-dolara-yukseldi/4162056",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-17T01:25+03:00",
    "sektor": false
   },
   {
@@ -379,20 +496,11 @@
    "sektor": false
   },
   {
-   "baslik": "AK Parti Genel Başkanvekili Ala'dan, Cumhurbaşkanı Erdoğan'ın G20 temaslarına ilişkin paylaşım",
-   "ozet": "AK Parti Genel Başkanvekili Efkan Ala, G20 Liderler Zirvesi'ne ilişkin \"Sayın Cumhurbaşkanımızın liderliğinde Türkiye, sistemin kurallarının nasıl işlemesi gerektiği konusunda söz üreten bir aktör olarak konumlanmaktadır.\" ifadelerini kulla",
-   "url": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskanvekili-aladan-cumhurbaskani-erdoganin-g20-temaslarina-iliskin-paylasim/4161860",
-   "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-16T21:20+03:00",
-   "sektor": false
-  },
-  {
    "baslik": "İsrail'in BM personeli ve tesislerine yönelik saldırıları Suriye'den Yemen'e uzanıyor",
    "ozet": "İsrail ordusunun Suriye'nin güneyindeki BM üssüne düzenlediği saldırıda 3 BM askerinin hayatını kaybetmesi, İsrail'in geçmişte BM personeli ve tesislerini hedef aldığı olayları yeniden gündeme getirdi.",
    "url": "https://www.aa.com.tr/tr/dunya/israilin-bm-personeli-ve-tesislerine-yonelik-saldirilari-suriyeden-yemene-uzaniyor/4161851",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-16T21:04+03:00",
    "sektor": false
   },
@@ -419,7 +527,7 @@
    "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, bütçe yükünün azalmasıyla bir mali alanın oluştuğunu ve bunu iki öncelikli alanda değerlendireceklerini belirtti.",
    "url": "https://www.aa.com.tr/tr/ekonomi/cumhurbaskani-yardimcisi-yilmaz-butce-yukunun-azalmasiyla-bir-mali-alanin-olustugunu-goruyoruz/4161848",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "ekonomi",
    "zaman": "2026-12-16T20:58+03:00",
    "sektor": false
   },
@@ -428,7 +536,7 @@
    "ozet": "ABD yönetimi, ABD'nin Ankara Büyükelçisi Tom Barrack’ın Suriye ve Irak Özel Temsilcisi olarak görev süresini 6 ay daha uzattığını duyurdu.",
    "url": "https://www.aa.com.tr/tr/dunya/abd-tom-barrack-in-suriye-ve-irak-ozel-temsilcisi-olarak-gorev-suresini-uzatti/4161846",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-16T20:57+03:00",
    "sektor": false
   },
@@ -437,7 +545,7 @@
    "ozet": "Londra'yı ziyaret eden İngiltere Kralı 3. Charles'ın küçük oğlu Prens Harry, eşi Meghan Markle ve çocuklarının Kraliyet ailesine ait saraylardan birinde bir gece kalma talebinin reddedildiği belirtildi.",
    "url": "https://www.aa.com.tr/tr/dunya/prens-harrynin-ailesiyle-birlikte-sarayda-bir-gece-kalma-talebi-reddedildi/4161844",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-16T20:56+03:00",
    "sektor": false
   },
@@ -446,17 +554,8 @@
    "ozet": "Epstein dosyasına ilişkin daha fazla belgenin açıklanmasını ve bunun için yasal mekanizmalar kurulmasını öngören \"Epstein Dosyaları Şeffaflık Yasası 2\" tasarısı, ABD Başkanı Trump'ın veto etmemesi halinde bu gece yarısı yasalaşacak.",
    "url": "https://www.aa.com.tr/tr/dunya/trumpin-epstein-yasa-tasarisini-imzalamasi-ya-da-veto-etmesi-icin-suresi-bugun-doluyor/4161835",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-16T20:48+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Samsung, Texas'taki yarı iletken yatırımlarını 133 milyar dolara çıkaracak",
-   "ozet": "Samsung Electronics, ABD'nin Texas eyaletindeki yarı iletken üretim yatırımlarını toplam 133 milyar dolara çıkarmayı ve 3 yeni üretim tesisi kurmayı planladığını duyurdu.",
-   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/samsung-texastaki-yari-iletken-yatirimlarini-133-milyar-dolara-cikaracak/4161833",
-   "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-16T20:46+03:00",
    "sektor": false
   },
   {
@@ -511,15 +610,6 @@
    "kaynak": "Bloomberg HT",
    "kategori": "finans",
    "zaman": "2026-12-16T20:10+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Bakan Güler: Atılan tüm adımlar şehitlerimizin aziz hatırasına asla leke düşürmeyecek niteliktedir",
-   "ozet": "Milli Savunma Bakanı Yaşar Güler, \"Terörsüz Türkiye\" sürecine ilişkin, \"Atılan tüm adımlar şehitlerimizin aziz hatırasına asla leke düşürmeyecek, gazilerimizin onuruna, asaletine ve emeklerine zarar vermeyecek niteliktedir.\" ifadesini kulla",
-   "url": "https://www.aa.com.tr/tr/gundem/bakan-guler-atilan-tum-adimlar-sehitlerimizin-aziz-hatirasina-asla-leke-dusurmeyecek-niteliktedir/4161790",
-   "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-16T20:07+03:00",
    "sektor": false
   },
   {
@@ -592,15 +682,6 @@
    "kaynak": "BBC Türkçe",
    "kategori": "dunya",
    "zaman": "2026-12-16T19:09+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Meta'dan ABD'de çocuklara yönelik önlemler: Instagram ve Facebook'ta ne değişiyor?",
-   "ozet": "Meta davaların ardından ABD'deki sosyal medya platformlarına gençler için kısıtlamalar getirdi. Gençlere ekran molaları vermeleri söylenecek ve ebeveynler de çocuklarının izlediği içerikleri kısmen kontrol edebilecekler.",
-   "url": "https://www.bbc.com/turkce/articles/c6lym33x1pvzo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Türkçe",
-   "kategori": "dunya",
-   "zaman": "2026-12-16T19:08+03:00",
    "sektor": false
   },
   {
@@ -793,24 +874,6 @@
    "sektor": false
   },
   {
-   "baslik": "Gazze'de diyaliz hastaları İsrail ablukası nedeniyle hayati tehlikeyle karşı karşıya",
-   "ozet": "Ateşkese rağmen tıbbi malzeme kısıtlamasının sürdüğü Gazze'de diyaliz cihazlarının çalıştırılması ve sterilizasyonunda kullanılan sitrik asit tükenmek üzere; bu durum 683 böbrek yetmezliği hastasının hayatını tehdit ediyor.",
-   "url": "https://www.aa.com.tr/tr/dunya/gazzede-diyaliz-hastalari-israil-ablukasi-nedeniyle-hayati-tehlikeyle-karsi-karsiya/4161581",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-16T17:22+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Türkiye'nin F-35'leri \"hızlı bir şekilde\" alacak olması İsrail'in gündeminde",
-   "ozet": "ABD Başkanı Donald Trump'ın Türkiye'nin F-35 savaş uçaklarını \"hızlı bir şekilde\" alacağını açıklaması, İsrail basınında gündem oldu.",
-   "url": "https://www.aa.com.tr/tr/dunya/turkiyenin-f-35leri-hizli-bir-sekilde-alacak-olmasi-israilin-gundeminde-/4161543",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-16T17:16+03:00",
-   "sektor": false
-  },
-  {
    "baslik": "Yedi Türk girişimi Münih'te 110 görüşme gerçekleştirdi",
    "ozet": "Yapı Kredi FRWRD'ın Tenity iş birliğiyle yürüttüğü program kapsamında yedi Türk girişimi, Almanya, Avusturya ve İsviçre'yi kapsayan DACH bölgesindeki yatırımcılar ve potansiyel müşterilerle bir araya geldi.",
    "url": "https://www.bloomberght.com/yedi-turk-girisimi-munihte-110-gorusme-gerceklestirdi-3797924",
@@ -826,15 +889,6 @@
    "kaynak": "Bloomberg HT",
    "kategori": "finans",
    "zaman": "2026-12-16T17:09+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Memnu hakları iade edilen Abdullah Zeydan: 'Kayyumun gerekçesi ortadan kalktı'",
-   "ozet": "Yerine kayyum atanan Van Büyükşehir Belediye Başkanı Abdullah Zeydan'ın, mahkeme kararıyla yasaklanan hakları, yani memnu hakları iade edildi. BBC Türkçe'ye konuşan Zeydan, mahkeme kararı ile kayyum uygulamasının gerekçesini ortadan kaldırd",
-   "url": "https://www.bbc.com/turkce/articles/c81dvwl5lp6no?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Türkçe",
-   "kategori": "dunya",
-   "zaman": "2026-12-16T16:58+03:00",
    "sektor": false
   },
   {
@@ -862,15 +916,6 @@
    "kaynak": "AA",
    "kategori": "ekonomi",
    "zaman": "2026-12-16T16:53+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Rusya ile Ukrayna arasında yeni esir takası yapıldı",
-   "ozet": "Rusya Savunma Bakanlığı, Ukrayna ile yeniden yapılan esir takası kapsamında 502 Rus ve 502 Ukraynalı askerin serbest bırakıldığını bildirdi.",
-   "url": "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi/4161385",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-16T16:43+03:00",
    "sektor": false
   },
   {
@@ -955,48 +1000,12 @@
    "sektor": false
   },
   {
-   "baslik": "AP'de Filistin toprakları gasbedilerek kurulan İsrail yerleşimlerinde üretilen malların yasaklanması girişimi",
-   "ozet": "Avrupa Parlamentosunda (AP) farklı siyasi gruplardan milletvekilleri, işgal altındaki Filistin toprakları gasbedilerek kurulan İsrail yerleşimlerinde üretilen malların Avrupa Birliği'ne (AB) ithalatının yasaklanması için girişimde bulundu.",
-   "url": "https://www.aa.com.tr/tr/dunya/apde-filistin-topraklari-gasbedilerek-kurulan-israil-yerlesimlerinde-uretilen-mallarin-yasaklanmasi-girisimi/4161329",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-16T16:08+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Irak kara sularında 2 yabancı petrol tankeri İHA saldırısına uğradı",
-   "ozet": "Irak Başbakanlığı Askeri Ofisi’ne bağlı Güvenlik Medya Ağı, ülke kara sularında 2 yabancı petrol tankerinin insansız hava aracıyla (İHA) hedef alındığını bildirdi.",
-   "url": "https://www.aa.com.tr/tr/dunya/irak-kara-sularinda-2-yabanci-petrol-tankeri-iha-saldirisina-ugradi/4161326",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-16T16:06+03:00",
-   "sektor": false
-  },
-  {
    "baslik": "Dünya Altın Konseyi'nden 2027 altın beklentisi",
    "ozet": "Dünya Altın Konseyi Küresel Araştırma Başkanı Juan Carlos Artigas, altın fiyatlarının mevcut seviyelerden yüzde 10 ila 15'ten daha fazla gerilemesini düşük bir ihtimal olarak değerlendirdi.",
    "url": "https://www.bloomberght.com/dunya-altin-konseyi-nden-2027-altin-beklentisi-3797900",
    "kaynak": "Bloomberg HT",
    "kategori": "finans",
    "zaman": "2026-12-16T15:58+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "İsrail'in yakıt girişini kısıtlaması nedeniyle Gazze'deki hastanelerde sağlık hizmetleri durma noktasına geldi",
-   "ozet": "İsrail'in soykırıma varan saldırılarıyla büyük yıkıma uğratıp tıbbi malzeme ve yakıt girişini engellediği Gazze'deki hastaneler, jeneratörleri çalıştıran yakıt eksikliği nedeniyle hizmet dışı kalma noktasına geldi.",
-   "url": "https://www.aa.com.tr/tr/dunya/israilin-yakit-girisini-kisitlamasi-nedeniyle-gazzedeki-hastanelerde-saglik-hizmetleri-durma-noktasina-geldi/4161295",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-16T15:49+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "'TRIPP Projesi' için Türkiye dahil altı ülkenin imzaladığı yeni bildirge ne anlama geliyor?",
-   "ozet": "ABD, Türkiye, Azerbaycan, Ermenistan, Kazakistan ve Özbekistan \"Trump Yolu\" olarak adlandırılan transit koridorunu destekleyen bir bildiri imzaladı. Bu bildirge ne anlama geliyor? Ülkeleri nasıl etkileyecek?",
-   "url": "https://www.bbc.com/turkce/articles/cxzd96e9qm04o?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Türkçe",
-   "kategori": "dunya",
-   "zaman": "2026-12-16T15:49+03:00",
    "sektor": false
   },
   {
@@ -1258,15 +1267,6 @@
    "kaynak": "Bloomberg HT",
    "kategori": "finans",
    "zaman": "2026-12-16T13:08+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "İçişleri Bakanlığı personel alımı sonuçları ne zaman açıklanacak? 1170 işçi alınacak",
-   "ozet": "İçişleri Bakanlığının merkez ve taşra teşkilatında görevlendirilmek üzere alacağı 1170 sözleşmeli personel için geri sayım başladı. Başvuru süresini 18 Aralık'a kadar uzatan bakanlığın sonuçları açıklayacağı tarih merak ediliyor. Peki, İçiş",
-   "url": "https://www.ntv.com.tr/turkiye/galeri-icisleri-bakanligi-personel-alimi-sonuclari-ne-zaman-aciklanacak-1170-isci-alinacak-1755816",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-16T12:58+03:00",
    "sektor": false
   },
   {
