@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T03:28+03:00",
+ "guncelleme": "2026-12-18T08:52+03:00",
  "piyasa": [
   {
    "ad": "BIST 100",
@@ -9,49 +9,67 @@
   },
   {
    "ad": "Dolar/TL",
-   "deger": "51,39",
-   "degisim": "+%0,37",
+   "deger": "51,36",
+   "degisim": "+%0,31",
    "yon": "up"
   },
   {
    "ad": "Euro/TL",
-   "deger": "55,17",
-   "degisim": "−%0,16",
+   "deger": "55,22",
+   "degisim": "−%0,08",
    "yon": "down"
   },
   {
    "ad": "Gram altın",
-   "deger": "6.126 ₺",
-   "degisim": "+%0,50",
+   "deger": "6.098 ₺",
+   "degisim": "+%0,09",
    "yon": "up"
   },
   {
    "ad": "Brent",
-   "deger": "87,29 $",
-   "degisim": "+%2,96",
+   "deger": "87,52 $",
+   "degisim": "+%3,23",
    "yon": "up"
   },
   {
    "ad": "Bitcoin",
-   "deger": "45.113 $",
-   "degisim": "+%2,83",
-   "yon": "up"
+   "deger": "44.789 $",
+   "degisim": "−%0,34",
+   "yon": "down"
   },
   {
    "ad": "Ethereum",
-   "deger": "1.447 $",
-   "degisim": "+%6,68",
+   "deger": "1.431 $",
+   "degisim": "+%2,18",
    "yon": "up"
   }
  ],
  "sonDakika": [
   {
-   "baslik": "Tayvanlı şirket TSMC, ABD'deki yeni fabrikasında 2 nanometre çipler üretecek",
-   "ozet": "Dünyanın en büyük çip üreticisi Tayvanlı TSMC, ABD'nin Texas eyaletinde kuracağı fabrikada ileri teknoloji 2 nanometre çipler üretmeyi planlıyor.",
-   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/tayvanli-sirket-tsmc-abddeki-yeni-fabrikasinda-2-nanometre-cipler-uretecek/4163296",
+   "baslik": "Taksicilerin hasılat esaslı vergilemeden yararlanmasına ilişkin tebliğ Resmi Gazete'de",
+   "ozet": "Taksiler için \"mali cihaz\" uygulamasında gerekli şartları taşıyan mükelleflerin hasılat esaslı kazanç tespiti uygulamasından yararlanabilmesine ilişkin düzenlemenin usul ve esaslarına dair ayrıntılar netleşti.",
+   "url": "https://www.aa.com.tr/tr/ekonomi/taksicilerin-hasilat-esasli-vergilemeden-yararlanmasina-iliskin-teblig-resmi-gazetede/4163326",
    "kaynak": "AA",
    "kategori": "gundem",
-   "zaman": "2026-12-18T03:19+03:00",
+   "zaman": "2026-12-18T08:47+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İstanbul'da yasa dışı bahis soruşturmasında futbol federasyonu yönetim kurulu üyesi gözaltına alındı",
+   "ozet": "İstanbul'da yürütülen yasa dışı bahis soruşturması kapsamında Türkiye Futbol Federasyonu (TFF) A Milli Takım'dan sorumlu yönetim kurulu üyesi Tahir Ediz Kıray gözaltına alındı.",
+   "url": "https://www.aa.com.tr/tr/gundem/istanbulda-yasa-disi-bahis-sorusturmasinda-futbol-federasyonu-yonetim-kurulu-uyesi-gozaltina-alindi/4163325",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-18T08:40+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "ABD'de çip politikaları tartışması",
+   "ozet": "ABD Ticaret Bakanı Lutnick, Nvidia'nın ağır yaptırımlarla karşılaşabileceğini açıkladı. Lutnick'in Çin'e yönelik çip ihracatı kısıtlamalarına ilişkin kararların sorumluluğunu diğer yetkililere yüklemesi ise Trump yönetimindeki görüş ayrılık",
+   "url": "https://www.bloomberght.com/abd-de-cip-politikalari-tartismasi-3798188",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-18T08:32+03:00",
    "sektor": false
   },
   {
@@ -60,7 +78,115 @@
    "url": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-18-aralik-2026-1756041",
    "kaynak": "NTV",
    "kategori": "turkiye",
-   "zaman": "2026-12-18T03:00+03:00",
+   "zaman": "2026-12-18T08:30+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Sunucu Okan Karacan gözaltına alındı",
+   "ozet": "Hakkında \"Tehdit\" suçundan arama kararı bulunan sunucu Okan Karacan, gözaltına alındı.",
+   "url": "https://www.ntv.com.tr/turkiye/sunucu-okan-karacan-gozaltina-alindi-1756042",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-18T08:27+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Küresel piyasalar yapay zekada iyimser tarafa geçti",
+   "ozet": "Küresel piyasalar yapay zeka yatırımlarına ilişkin iyimserliğin yeniden güçlenmesiyle teknoloji hisseleri öncülüğünde yükseliş kaydetti.",
+   "url": "https://www.bloomberght.com/kuresel-piyasalar-yapay-zekada-iyimser-tarafa-gecti-3798187",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-18T08:27+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Japonya merkez bankası politika faizini 31 yılın en yüksek seviyesine çıkardı",
+   "ozet": "Japonya Merkez Bankası (BoJ), enflasyonu kontrol altında tutmak amacıyla politika faizini 25 baz puan artırarak son 31 yılın en yüksek seviyesi olan yüzde 1,5'e çıkardı.",
+   "url": "https://www.aa.com.tr/tr/dunya/japonya-merkez-bankasi-politika-faizini-31-yilin-en-yuksek-seviyesine-cikardi/4163308",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-18T07:14+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Japonya Merkez Bankası faizleri 1995'ten bu yana en yüksek seviyeye çıkardı",
+   "ozet": "Japonya Merkez Bankası (BOJ), cuma günü sona eren iki günlük toplantısının ardından politika faizini 25 baz puan artırarak 1995 yılından bu yana en yüksek seviye olan %1,5'e yükseltti.",
+   "url": "https://www.bloomberght.com/japonya-merkez-bankasi-faizleri-1995ten-bu-yana-en-yuksek-seviyeye-cikardi-3798183",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-18T06:46+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Bitcoin 45.000 doların altında: Haftalık kayıplar sürüyor",
+   "ozet": "",
+   "url": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-45000-dolarn-altnda-haftalk-kayplar-suruyor-4199544",
+   "kaynak": "Investing.com",
+   "kategori": "kripto",
+   "zaman": "2026-12-18T05:53+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İki pilotun öldüğü kazada skandal. Kule personeli mesaiyi erken bırakmış",
+   "ozet": "New York'ta yolcu uçağının inişte itfaiye aracıyla çarpıştığı ve iki pilotun öldüğü kazadan ihmal zinciri çıktı. Mesaiyi 1 saat erken bırakan iki hava trafik kontrolörü görevden uzaklaştırıldı.",
+   "url": "https://www.ntv.com.tr/dunya/iki-pilotun-oldugu-kazada-skandal-kule-personeli-mesaiyi-erken-birakmis-1756055",
+   "kaynak": "NTV",
+   "kategori": "dunya",
+   "zaman": "2026-12-18T05:41+03:00",
+   "sektor": true
+  },
+  {
+   "baslik": "ABD yasaklıyor, Çin yeni yollar buluyor: Çip savaşında yeni cephe",
+   "ozet": "ABD'nin gelişmiş yapay zeka çiplerine yönelik ihracat kısıtlamaları Çinli teknoloji devlerini alternatif arayışlara yöneltti. Şirketler, Avrupa üzerinden yeni çip kaçakçılığı güzergahları oluşturuyor.",
+   "url": "https://www.ntv.com.tr/dunya/abd-yasakliyor-cin-yeni-yollar-buluyor-cip-savasinda-yeni-cephe-1756038",
+   "kaynak": "NTV",
+   "kategori": "dunya",
+   "zaman": "2026-12-18T04:27+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Gece yarısı rehine krizi",
+   "ozet": "Eskişehir'de tartıştığı eşini bıçakla rehin alan şüpheli gözaltına alındı. Arbedede bir polis memurunun bacağı kırıldı.",
+   "url": "https://www.ntv.com.tr/turkiye/gece-yarisi-rehine-krizi-1756054",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-18T04:17+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "BM'den beş ülkeye iklim değişikliğinin yıkıcı etkilerini telafi etmek için mali destek",
+   "ozet": "İklim değişikliğine bağlı kayıp ve zararların etkilerini hafifletmek amacıyla mali destek almaya hak kazanan ilk beş ülkeye onay çıktı.",
+   "url": "https://www.bbc.com/turkce/articles/cmkgkkr0gl7xo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Türkçe",
+   "kategori": "dunya",
+   "zaman": "2026-12-18T03:55+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Tarih öncesindeki dev eklembacaklılar ne kadar büyüktü?",
+   "ozet": "İlk dinozorun ortaya çıkmasından milyonlarca yıl önce, Dünya'ya kutup ayıları kadar büyük dev eklembacaklılar hükmediyordu. Peki bu canlılar neye benziyordu?",
+   "url": "https://www.bbc.com/turkce/articles/c3pw44jnxknvo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Türkçe",
+   "kategori": "dunya",
+   "zaman": "2026-12-18T03:51+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Trump'tan 2028 için Vance-Rubio formülü",
+   "ozet": "ABD Başkanı Donald Trump, 2028'deki seçim için yardımcısı JD Vance ile Dışişleri Bakanı Marco Rubio'nun başkanlık yarışına birlikte girmesi gerektiğini söyledi: \"Böyle bir ikiliyi kim yenebilir ki?\"",
+   "url": "https://www.ntv.com.tr/dunya/trump-2028-icin-isaret-etti-secime-birlikte-girseler-harika-olur-1756053",
+   "kaynak": "NTV",
+   "kategori": "dunya",
+   "zaman": "2026-12-18T03:43+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Tayvanlı şirket TSMC, ABD'deki yeni fabrikasında 2 nanometre çipler üretecek",
+   "ozet": "Dünyanın en büyük çip üreticisi Tayvanlı TSMC, ABD'nin Texas eyaletinde kuracağı fabrikada ileri teknoloji 2 nanometre çipler üretmeyi planlıyor.",
+   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/tayvanli-sirket-tsmc-abddeki-yeni-fabrikasinda-2-nanometre-cipler-uretecek/4163296",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-18T03:19+03:00",
    "sektor": false
   },
   {
@@ -244,15 +370,6 @@
    "sektor": false
   },
   {
-   "baslik": "Sunucu Okan Karacan gözaltına alındı",
-   "ozet": "Hakkında 'Tehdit' suçundan arama kararı bulunan sunucu Okan Karacan gözaltına alındı.",
-   "url": "https://www.ntv.com.tr/turkiye/sunucu-okan-karacan-gozaltina-alindi-1756042",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-18T00:09+03:00",
-   "sektor": false
-  },
-  {
    "baslik": "Elazığ ve Sivas'ta taşımalı eğitime 1 gün ara verildi",
    "ozet": "Elazığ'da kent merkezi, Sivrice ile Baskil ilçelerinde ve Sivas il merkezinde taşımalı eğitime olumsuz hava koşulları nedeniyle bir gün ara verildi.",
    "url": "https://www.aa.com.tr/tr/gundem/elazig-ve-sivasta-tasimali-egitime-1-gun-ara-verildi/4163244",
@@ -397,15 +514,6 @@
    "sektor": true
   },
   {
-   "baslik": "ABD yasaklıyor, Çin yeni yollar buluyor: Çip savaşında yeni cephe",
-   "ozet": "ABD'nin gelişmiş yapay zeka çiplerine yönelik ihracat kısıtlamaları Çinli teknoloji devlerini alternatif arayışlara yöneltti. Şirketler, Avrupa üzerinden yeni çip kaçakçılığı güzergahları oluşturuyor.",
-   "url": "https://www.ntv.com.tr/dunya/abd-yasakliyor-cin-yeni-yollar-buluyor-cip-savasinda-yeni-cephe-1756038",
-   "kaynak": "NTV",
-   "kategori": "dunya",
-   "zaman": "2026-12-17T22:54+03:00",
-   "sektor": false
-  },
-  {
    "baslik": "ABD Ticaret Bakanı'ndan Nvidia çipleriyle ilgili iddialara yanıt",
    "ozet": "ABD Ticaret Bakanı Howard Lutnick, Nvidia çiplerinin Çin'e kaçırıldığı iddialarına ilişkin Senato'da soruları yanıtladı. Lutnick, hiçbir soruşturmayı durdurmadığını ve şirketlerin kara listeye alınmasını engellemediğini savundu.",
    "url": "https://www.bloomberght.com/abd-ticaret-bakani-ndan-nvidia-cipleriyle-ilgili-iddialara-yanit-3798154",
@@ -518,7 +626,7 @@
    "ozet": "Rusya Devlet Başkanı Vladimir Putin, NATO'nun genişlemesine karşılık vermek zorunda olduklarını belirterek, \"Tehdit altında olan bölgelerde gerekli askeri birlikleri konuşlandırmamız gerekiyor.\" dedi.",
    "url": "https://www.aa.com.tr/tr/dunya/putin-natonun-tehdit-olusturdugu-bolgelere-asker-konuslandiracaklarini-soyledi/4163147",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-17T21:55+03:00",
    "sektor": false
   },
@@ -527,7 +635,7 @@
    "ozet": "İsrail Savunma Bakanı Avigdor Liberman, ülkeyi ziyaret eden ABD Merkez Kuvvetler Komutanı Amiral Brad Cooper ile ilk çalışma toplantısında İran'a yönelik muhtemel ortak saldırıları ele aldı.",
    "url": "https://www.aa.com.tr/tr/dunya/israil-savunma-bakani-centcom-komutani-ile-irana-muhtemel-ortak-saldirilari-ele-aldi/4163145",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-17T21:51+03:00",
    "sektor": false
   },
@@ -563,7 +671,7 @@
    "ozet": "ABD'nin Birleşmiş Milletler (BM) Daimi Temsilci Yardımcısı Tammy Bruce, görevinden ayrıldığını bildirdi.",
    "url": "https://www.aa.com.tr/tr/dunya/abdnin-birlesmis-milletler-daimi-temsilci-yardimcisi-tammy-bruce-gorevinden-ayrildi/4163115",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-17T21:00+03:00",
    "sektor": false
   },
@@ -790,15 +898,6 @@
    "kaynak": "NTV",
    "kategori": "turkiye",
    "zaman": "2026-12-17T18:56+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "BMGK, Golan Tepeleri'ndeki BM Ateşkes Gözlem Gücü'nün görev süresini 6 ay daha uzattı",
-   "ozet": "Birleşmiş Milletler Güvenlik Konseyi (BMGK), Birleşmiş Milletlerin (BM) Golan Tepeleri'ndeki Ateşkes Gözlem Gücü'nün (UNDOF) görev süresini 30 Haziran 2027'ye kadar uzatma kararı aldı.",
-   "url": "https://www.aa.com.tr/tr/dunya/bmgk-golan-tepelerindeki-bm-ateskes-gozlem-gucunun-gorev-suresini-6-ay-daha-uzatti/4162988",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-17T18:50+03:00",
    "sektor": false
   },
   {
@@ -1294,105 +1393,6 @@
    "kaynak": "Bloomberg HT",
    "kategori": "finans",
    "zaman": "2026-12-17T13:45+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Türkiye-Arnavutluk Ekonomi ve Ticaret Ortak Komitesinin kurulmasına ilişkin protokol imzalandı",
-   "ozet": "Arnavutluk'un başkenti Tiran'da, Türkiye-Arnavutluk Ekonomi ve Ticaret Ortak Komitesi (JETCO) kurulmasına ilişkin protokol imzalandı.",
-   "url": "https://www.aa.com.tr/tr/ekonomi/turkiye-arnavutluk-ekonomi-ve-ticaret-ortak-komitesinin-kurulmasina-iliskin-protokol-imzalandi/4162583",
-   "kaynak": "AA",
-   "kategori": "ekonomi",
-   "zaman": "2026-12-17T13:41+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "İstanbul Havalimanı günlük ortalama 1318 uçuşla Avrupa'nın en yoğun havalimanı",
-   "ozet": "İstanbul Havalimanı günlük 1318 uçuş ortalamasıyla Avrupa'nın en yoğun havalimanı oldu.",
-   "url": "https://www.aa.com.tr/tr/ekonomi/istanbul-havalimani-gunluk-ortalama-1318-ucusla-avrupanin-en-yogun-havalimani/4162569",
-   "kaynak": "AA",
-   "kategori": "ekonomi",
-   "zaman": "2026-12-17T13:34+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Senato onayladı. ABD'de Çin menşeli araçlara 2042'ye kadar yasak geliyor",
-   "ozet": "ABD Senatosu; Çin, İran, Rusya ve Kuzey Kore ile bağlantılı araçların ithalat, üretim ve satışını 2027'den itibaren en az 15 yıl süreyle yasaklayacak tasarıyı oy birliğiyle kabul etti.",
-   "url": "https://www.ntv.com.tr/dunya/senato-onayladi-abdde-cin-menseli-araclara-2042ye-kadar-yasak-geliyor-1755964",
-   "kaynak": "NTV",
-   "kategori": "dunya",
-   "zaman": "2026-12-17T13:29+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "İstanbul'da korkunç olay. Eski kayınvalidesiyle tartıştı, 12 yaşındaki kızını öldürdü",
-   "ozet": "İstanbul'un Maltepe ilçesinde eski kayınvalidesi ile tartışan bir kişi, 12 yaşındaki kızını silahla vurarak öldürdü. Katil zanlısı baba gözaltına alındı.",
-   "url": "https://www.ntv.com.tr/turkiye/istanbulda-korkunc-olay-eski-kayinvalidesiyle-tartisti-12-yasindaki-kizini-oldurdu-1755958",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-17T13:23+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Guardiola, Filistin spor kulübü Lajee Celtic'in formasını giyerek tanıtımına destek verdi",
-   "ozet": "İspanyol teknik direktör Pep Guardiola, işgal altındaki Batı Şeria'da bulunan Aida mülteci kampındaki Filistin spor kulübü Lajee Celtic'in formasını giyerek tanıtımına destek verdi.",
-   "url": "https://www.aa.com.tr/tr/spor/guardiola-filistin-spor-kulubu-lajee-celticin-formasini-giyerek-tanitimina-destek-verdi/4162513",
-   "kaynak": "AA",
-   "kategori": "spor",
-   "zaman": "2026-12-17T13:06+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Beyaz ette rekor büyümenin ardından yavaşlama bekleniyor",
-   "ozet": "Rabobank, küresel kanatlı eti üretiminde 2026 yılında yüzde 4,1 ile rekor büyüme beklerken, 2027'de büyüme hızının yüzde 2,5-3 aralığına gerileyeceğini öngördü.",
-   "url": "https://www.bloomberght.com/beyaz-ette-rekor-buyumenin-ardindan-yavaslama-bekleniyor-3798007",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-17T13:06+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Çin ve ABD'den ticaret gerilimini düşürmek için yeni çaba",
-   "ozet": "Çin ve ABD, geçen yıl karşılıklı tarife artışlarıyla tırmanan ticaret geriliminin ardından vardıkları geçici uzlaşmanın süresini daha fazla uzatmak üzere birlikte çalışacaklarını bildirdi.",
-   "url": "https://www.bloomberght.com/cin-ve-abd-den-ticaret-gerilimini-dusurmek-icin-yeni-caba-3798003",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-17T12:59+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Almanya iş dünyası görünümünde 5 ay sonra ilk kötüleşme",
-   "ozet": "Almanya'nın iş dünyasına ilişkin görünümü yılın son ayında sürpriz bir şekilde kötüleşti. Bu durum, Avrupa'nın en büyük ekonomisindeki toparlanmanın dengesiz olacağını gösteriyor.",
-   "url": "https://www.bloomberght.com/almanya-is-dunyasi-gorunumunde-5-ay-sonra-ilk-kotulesme-3798002",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-17T12:59+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Daha fazla Epstein belgesi açıklanmasına Trump'tan veto",
-   "ozet": "ABD Başkanı Donald Trump, fuhuş ağı kurmakla yargılanırken hapishanede ölü bulunan Jeffrey Epstein ile ilgili daha fazla belge yayınlanmasını öngören yasayı sürenin dolmasına 20 dakika kala veto etti.",
-   "url": "https://www.ntv.com.tr/dunya/galeri-daha-fazla-epstein-belgesi-aciklanmasina-trumptan-veto-1755971",
-   "kaynak": "NTV",
-   "kategori": "dunya",
-   "zaman": "2026-12-17T12:46+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Yılbaşı öncesi havacılık sektöründen uyarı. Uçuşlar aksayabilir",
-   "ozet": "Avrupa'nın önde gelen havayolu ve havalimanı birlikleri, Avrupa Birliği'nin yeni dijital Giriş/Çıkış Sistemi'ndeki (EES) eksikliklerin giderilmesi için Avrupa Komisyonu ve üye ülkelere çağrı yaptı.",
-   "url": "https://www.ntv.com.tr/dunya/galeri-yilbasi-oncesi-havacilik-sektorunden-uyari-ucuslar-aksayabilir-1755960",
-   "kaynak": "NTV",
-   "kategori": "dunya",
-   "zaman": "2026-12-17T12:42+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "AJet'ten KKTC uçuşlarında indirimli bilet kampanyası",
-   "ozet": "AJet, KKTC uçuşlarında vergiler hariç yüzde 25 indirimli biletleri satışa sundu.",
-   "url": "https://www.aa.com.tr/tr/ekonomi/ajetten-kktc-ucuslarinda-indirimli-bilet-kampanyasi-/4162466",
-   "kaynak": "AA",
-   "kategori": "ekonomi",
-   "zaman": "2026-12-17T12:42+03:00",
    "sektor": false
   }
  ],
