@@ -1,66 +1,1056 @@
 {
- "guncelleme": "2026-12-22T05:04+03:00",
+ "guncelleme": "2026-12-22T11:48+03:00",
  "piyasa": [
   {
    "ad": "BIST 100",
-   "deger": "11.098,00",
-   "degisim": "+%1,85",
+   "deger": "11.003,60",
+   "degisim": "+%2,76",
    "yon": "up"
   },
   {
    "ad": "Dolar/TL",
-   "deger": "51,44",
-   "degisim": "+%0,40",
+   "deger": "51,46",
+   "degisim": "+%0,44",
    "yon": "up"
   },
   {
    "ad": "Euro/TL",
-   "deger": "55,03",
-   "degisim": "−%0,26",
+   "deger": "55,14",
+   "degisim": "−%0,06",
    "yon": "down"
   },
   {
    "ad": "Gram altın",
-   "deger": "6.005 ₺",
-   "degisim": "−%0,21",
+   "deger": "5.979 ₺",
+   "degisim": "−%3,24",
    "yon": "down"
   },
   {
    "ad": "Brent",
-   "deger": "88,29 $",
-   "degisim": "+%2,45",
-   "yon": "up"
+   "deger": "89,28 $",
+   "degisim": "−%0,42",
+   "yon": "down"
   },
   {
    "ad": "Bitcoin",
-   "deger": "45.078 $",
-   "degisim": "−%2,11",
+   "deger": "45.459 $",
+   "degisim": "−%0,32",
    "yon": "down"
   },
   {
    "ad": "Ethereum",
-   "deger": "1.488 $",
-   "degisim": "−%1,93",
+   "deger": "1.467 $",
+   "degisim": "−%2,28",
    "yon": "down"
   }
  ],
  "sonDakika": [
   {
+   "baslik": "Afyonkarahisar'da vahşet: Önce sekiz kişi dövdüler sonra arabayla ezip öldürdüler",
+   "ozet": "Afyonkarahisar'da Hüseyin Acun isimli genç sekiz kişi tarafından önce dövüldü ardından otomobille ezilerek öldürüldü.",
+   "url": "https://www.ntv.com.tr/turkiye/afyonkarahisarda-vahset-once-sekiz-kisi-dovduler-sonra-arabayla-ezip-oldurduler-1756729",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T11:47+03:00",
+   "sektor": true
+  },
+  {
+   "baslik": "MEB'in Maarif Modeli'ne uygun hazırladığı çalışma kitapları EBA'da yayımlandı",
+   "ozet": "Milli Eğitim Bakanlığınca (MEB) Türkiye Yüzyılı Maarif Modeli kapsamında hazırlanan çalışma kitapları, Eğitim Bilişim Ağı (EBA) üzerinden öğretmen ve öğrencilerin kullanımına sunuldu.",
+   "url": "https://www.aa.com.tr/tr/gundem/mebin-maarif-modeline-uygun-hazirladigi-calisma-kitaplari-ebada-yayimlandi/4166985",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:43+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Pegasus 9 ayda 33,4 milyon yolcu taşıyarak gelirini 2,8 milyar avroya çıkardı",
+   "ozet": "Pegasus Hava Yolları Üst Yöneticisi Öztürk, yılın 9 ayında yolcu sayısını 33,4 milyona, toplam gelirleri ise yüzde 8 artışla 2,8 milyar avroya çıkardıklarını belirterek, 2027'de yeni hatlar ve kapasite artışıyla büyümeyi hedeflediklerini sö",
+   "url": "https://www.aa.com.tr/tr/ekonomi/pegasus-9-ayda-33-4-milyon-yolcu-tasiyarak-gelirini-2-8-milyar-avroya-cikardi/4166984",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:43+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Öğretim üyesi Sevinç Tay'ın şüpheli ölümü",
+   "ozet": "Malatya'nın Battalgazi ilçesinde, yaşadığı apartmanın teras katından düştüğü iddia edilen Malatya Turgut Özal Üniversitesi Öğretim Üyesi Sevinç Tay yaşamını yitirdi.",
+   "url": "https://www.ntv.com.tr/turkiye/ogretim-uyesi-sevinc-tayin-supheli-olumu-1756721",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T11:38+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "ABD ordusu, Küba civarında askeri tatbikat yaptı",
+   "ozet": "ABD ordusu, Washington yönetiminin Küba'ya baskıyı artırdığı bir dönemde Karayipler civarında askeri tatbikat düzenledi.",
+   "url": "https://www.aa.com.tr/tr/dunya/abd-ordusu-kuba-civarinda-askeri-tatbikat-yapti/4166974",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:36+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Yükselen akaryakıt fiyatları AB'de elektrikli otomobil talebini destekledi",
+   "ozet": "AB'de yılın ilk 11 ayında yaklaşık 2,52 milyon tam elektrikli otomobil satıldı ve bu araçların pazar payı bir yıl içinde yüzde 16,9'dan yüzde 24,2'ye yükseldi.",
+   "url": "https://www.aa.com.tr/tr/ekonomi/yukselen-akaryakit-fiyatlari-abde-elektrikli-otomobil-talebini-destekledi/4166969",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:34+03:00",
+   "sektor": true
+  },
+  {
+   "baslik": "Bursa'da okula balta ile girmeye çalıştı. 14 yaşındaki şüpheli yakalandı, çantasından not da çıktı",
+   "ozet": "Bursa'da bir ilköğretim okuluna girmeye çalışan 14 yaşındaki lise öğrencisi çantasında çok sayıda bıçak, kesici alet ve balta ile yakalandı. Şüphelinin çantasından çıkan not da dikkat çekti.",
+   "url": "https://www.ntv.com.tr/turkiye/galeri-bursada-okula-balta-ile-girmeye-calisti-14-yasindaki-supheli-yakalandi-cantasindan-not-da-cikti-1756716",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T11:33+03:00",
+   "sektor": false
+  },
+  {
    "baslik": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 22 Aralık 2026",
    "ozet": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 22 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar?",
    "url": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-22-aralik-2026-1756623",
    "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-22T05:00+03:00",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:30+03:00",
    "sektor": false
   },
   {
-   "baslik": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 7 kişi kurtarıldı, 5 kişi enkaz altında",
-   "ozet": "Konya'da 6 katlı bir bina çöktü. Bir kişinin cansız bedenine ulaşılırken, 7 kişi sağ kurtarıldı. Enkaz altındaki 5 kişi için kurtarma çalışmaları devam ediyor.",
-   "url": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-7-kisi-kurtarildi-5-kisi-enkaz-altinda-1756622",
+   "baslik": "Bir kişi 2027'ye milyoner olarak girecek. Büyük ikramiye tek bilete çıktı",
+   "ozet": "İrlanda'da Noel'den yalnızca birkaç gün önce yapılan loto çekilişinde bir talihli 4 milyon 94 bin 391 euro kazandı.",
+   "url": "https://www.ntv.com.tr/dunya/galeri-bir-kisi-2027ye-milyoner-olarak-girecek-buyuk-ikramiye-tek-bilete-cikti-1756711",
+   "kaynak": "NTV",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T11:29+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "DOSYA: Dünyada El Nino etkisi",
+   "ozet": "El Nino hava olayı küresel sıcaklık rekorunun kırılmasında etkili olurken, pek çok ülkeyi sel ve kuraklık riskine karşı alarma geçirdi.",
+   "url": "https://www.aa.com.tr/tr/dunya/dosya-dunyada-el-nino-etkisi/4166961",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:29+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Nvidia skandalından sonra ABD Kongresi'nden yapay zeka çipleri ihracatına kısıtlama",
+   "ozet": "ABD Kongresi, Amerikan yapımı yapay zekâ çiplerini kullanan ekipmanlar üreten ülkelere yönelik ihracat denetimleri getiren ve şirketlere, kısıtlamalara tabi ülkelere kaçakçılığı önlemek amacıyla yarı iletkenlerin takibini zorunlu kılan bir ",
+   "url": "https://www.bbc.com/turkce/articles/cvrll8k99yz4o?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Türkçe",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T11:28+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "AYM Başkanı İnce'den ilk mesajlar. \"Bireysel başvuruyu işler tutmak önceliklerimiz arasında\"",
+   "ozet": "Anayasa Mahkemesi (AYM) Başkanı Muhterem İnce, \"Anayasa Mahkemesi olarak insan haklarının hiçbir ayrım gözetilmeksizin korunmasına katkıda bulunmayı sürdüreceğiz.\" dedi.",
+   "url": "https://www.ntv.com.tr/turkiye/aym-baskani-inceden-ilk-mesajlar-bireysel-basvuruyu-isler-tutmak-onceliklerimiz-arasinda-1756705",
    "kaynak": "NTV",
    "kategori": "turkiye",
-   "zaman": "2026-12-22T04:59+03:00",
+   "zaman": "2026-12-22T11:24+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Irak'ın Basra Limanı'nda bir petrol tankeri kaynağı belirsiz bir mühimmatla hedef alındı",
+   "ozet": "Irak'ın güneyindeki Basra Limanı'nda bir petrol tankerinin kaynağı belirsiz mühimmatla hedef alındığı belirtildi.",
+   "url": "https://www.aa.com.tr/tr/dunya/irakin-basra-limaninda-bir-petrol-tankeri-kaynagi-belirsiz-bir-muhimmatla-hedef-alindi/4166950",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:24+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "ABD'de fırtına yaklaşık 275 bin haneyi elektriksiz bıraktı",
+   "ozet": "ABD'nin batısında etkili olan fırtına, yaklaşık 275 bin hanenin elektriksiz kalmasına yol açtı.",
+   "url": "https://www.aa.com.tr/tr/dunya/abdde-firtina-yaklasik-275-bin-haneyi-elektriksiz-birakti/4166941",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:22+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "AB, Rus LNG'sine alternatif ararken Moskova yeni pazarlara yöneliyor",
+   "ozet": "Avrupa Birliği'nin (AB) 1 Ocak 2027'de Rusya'dan sıvılaştırılmış doğal gaz (LNG) ithalatını tamamen durdurmasıyla ABD'nin Avrupa pazarındaki ağırlığının artması, Rusya'nın LNG ihracatında ise Asya pazarlarına yönelmesi bekleniyor.",
+   "url": "https://www.aa.com.tr/tr/ekonomi/ab-rus-lngsine-alternatif-ararken-moskova-yeni-pazarlara-yoneliyor/4166934",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:20+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "ASML'den ABD'nin çip yasasına ilişkin uyarı",
+   "ozet": "ASML Holding, ABD'nin Çin'e yönelik çip üretim ekipmanları ihracatına getirdiği yeni kısıtlamaların dünya çapında yarı iletken kıtlığını daha da derinleştirebileceği uyarısında bulundu.",
+   "url": "https://www.bloomberght.com/asml-den-abd-nin-cip-yasasina-iliskin-uyari-3798469",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T11:20+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Yapay zeka kullanımının artışıyla enerji sektöründe verimlilik ve tüketim dengesi öne çıkıyor",
+   "ozet": "Yapay zekanın doğru kullanımı, binalar, sanayi, elektrikli araçlar ve yenilenebilir enerji santrallerinde enerji verimliliğini artırma potansiyeli taşıyor.",
+   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-kullaniminin-artisiyla-enerji-sektorunde-verimlilik-ve-tuketim-dengesi-one-cikiyor/4166933",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:19+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Bu kış soğuk ataklarıyla geçecek: Beş bölge için uyarı yapıldı, İstanbul'a kar yağacak mı?",
+   "ozet": "Bu kış sıcaklıkların mevsim normallerinin üzerinde seyretmesi bekleniyor. Kış boyunca soğuk atakları gerçekleşeceğini belirten uzmanlar, bu ataklar içinde kar yağışları görüleceğine işaret ediyor.",
+   "url": "https://www.ntv.com.tr/turkiye/galeri-bu-kis-soguk-ataklariyla-gececek-bes-bolge-icin-uyari-yapildi-istanbula-kar-yagacak-mi-1756713",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T11:18+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Hamsterları ezerek öldürüp görüntüleri satıyordu. Hapis cezası verildi",
+   "ozet": "Japonya'da 36 yaşındaki bir adam, 55 hamsterın ayakla ezilerek vahşi bir şekilde katledildiği \"ezme videoları\" nedeniyle 18 ay hapis cezasına çarptırıldı.",
+   "url": "https://www.ntv.com.tr/dunya/hamsterlari-ezerek-oldurup-goruntuleri-satiyordu-hapis-cezasi-verildi-1756703",
+   "kaynak": "NTV",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T11:18+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Konya'daki binanın çökme anı",
+   "ozet": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, 11 kişi sağ kurtarıldı. Enkaz altındaki 1 kişi için kurtarma çalışmaları devam ediyor.",
+   "url": "https://www.ntv.com.tr/turkiye/video-konyadaki-binanin-cokme-ani-1756712",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T11:15+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Trabzonspor, Süper Lig'de 218 gün sonra sahasında kaybetti",
+   "ozet": "Trendyol Süper Lig'in 16. haftasında Kocaelispor'a 1-0 mağlup olan Trabzonspor, sahasında 218 gün sonra kaybetti.",
+   "url": "https://www.aa.com.tr/tr/spor/trabzonspor-super-ligde-218-gun-sonra-sahasinda-kaybetti/4166928",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:15+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Yapay zeka ajanları filozoflardan yardım istiyor",
+   "ozet": "Bağımsız hareket edebilen yapay zeka ajanları, çalışmalarını sürdürebilmek için araştırmacılara e-posta göndererek iş, finansman ve iletişim desteği talep ederken, bazı ajanlar kendi bilinçleri ve iç dünyaları hakkında ifadeler kullanıyor.",
+   "url": "https://www.bloomberght.com/yapay-zeka-ajanlari-filozoflardan-yardim-istiyor-3798468",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T11:15+03:00",
+   "sektor": true
+  },
+  {
+   "baslik": "Arnavutluk'ta Türk yatırımcılar için enerji, lojistik ve turizm öne çıkıyor",
+   "ozet": "DEİK Türkiye-Arnavutluk İş Konseyi Başkanı Kısakürek, Arnavutluk'un Avrupa pazarına yakınlığı, stratejik konumu ve genç iş gücüyle yatırımcılar için önemli fırsatlar sunduğunu söyledi.",
+   "url": "https://www.aa.com.tr/tr/ekonomi/arnavutlukta-turk-yatirimcilar-icin-enerji-lojistik-ve-turizm-one-cikiyor/4166924",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:14+03:00",
+   "sektor": true
+  },
+  {
+   "baslik": "Uçak içi temizlik görevlileri 12 dakikalık temizlik mesaisiyle zamana karşı yarışıyor",
+   "ozet": "TGS bünyesinde görevli her biri 7 kişiden oluşan uçak içi temizlik ekipleri, iki sefer arasında uçak tipine göre 12 ile 27 dakikada kabinleri temizleyerek yeni yolculara hazırlıyor.",
+   "url": "https://www.aa.com.tr/tr/gundem/ucak-ici-temizlik-gorevlileri-12-dakikalik-temizlik-mesaisiyle-zamana-karsi-yarisiyor/4166923",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:13+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Konya'da binanın kısmen çökmesine tanık olan kişi olay anını anlattı",
+   "ozet": "Konya'nın Karatay ilçesindeki 6 katlı binanın kısmen çökmesine şahit olan Mevlüt Koçkeçeci, yaşananları AA muhabiriyle paylaştı.",
+   "url": "https://www.aa.com.tr/tr/gundem/konyada-binanin-kismen-cokmesine-tanik-olan-kisi-olay-anini-anlatti/4166920",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:12+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Savunmada Türkiye modeli: Küresel rekabette yeni güç",
+   "ozet": "Geldiğimiz noktada Türkiye, savunma sanayisinde \"yapabilir miyiz?\" eşiğini aşarak seri üretim, sürdürülebilir ihracat ve doktrin belirleme dönemine girdi.",
+   "url": "https://www.aa.com.tr/tr/analiz/savunmada-turkiye-modeli-kuresel-rekabette-yeni-guc/4166918",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:11+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İsa Aras Mersinli'nin Discord yazışmaları ortaya çıktı: \"İşler harika gidiyor\"",
+   "ozet": "Kahramanmaraş'taki okul saldırısını gerçekleştiren İsa Aras Mersinli'nin Discord uygulamasındaki yazışmaları ortaya çıktı. Mersinli'nin yazışmalarda saldırı hazırlıklarından söz ettiği belirlendi.",
+   "url": "https://www.ntv.com.tr/turkiye/galeri-isa-aras-mersinlinin-discord-yazismalari-ortaya-cikti-isler-harika-gidiyor-1756693",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T11:09+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Yapay güneş: Uzak bir hayal mi yakın bir gelecek mi?",
+   "ozet": "Füzyon, uzun vadede dünyanın enerji ihtiyacının karşılanması, fosil yakıtlara bağımlılığın azaltılması, enerji arz güvenliğinin sağlanması ve iklim değişikliğiyle mücadele açısından küresel enerji sistemini dönüştürebilecek bir potansiyele ",
+   "url": "https://www.aa.com.tr/tr/analiz/yapay-gunes-uzak-bir-hayal-mi-yakin-bir-gelecek-mi/4166911",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:07+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Nadir hastalık araştırmalarında hasta temsilcilerine de danışılacak",
+   "ozet": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumunun da katıldığı uluslararası çağrı kapsamında hasta temsilcileri, yeni tanımlanan nadir hastalıklara ilişkin araştırma projelerinin hem hazırlık hem de değerlendirme aşamasında söz sahibi olac",
+   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/nadir-hastalik-arastirmalarinda-hasta-temsilcilerine-de-danisilacak/4166908",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:06+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Çip savaşında Japonya'dan egemenlik vurgusu",
+   "ozet": "Çin'in gelişmiş yapay zeka çiplerine erişimini kısıtlayan yeni yasal düzenlemelerin ABD Kongresi'nden geçmesinin ardından Japonya'nın üst düzey isimlerinden uyarı geldi",
+   "url": "https://www.bloomberght.com/cip-savasinda-japonyadan-egemenlik-vurgusu-3798467",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T11:05+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Aşırı sıcaklık, kuraklık ve sel riskleri bölgelere göre büyük farklar gösteriyor",
+   "ozet": "Pasifik Okyanusu'nda deniz yüzey suyunun ısınmasıyla başlayan El Nino, dünya genelinde etkilediği bölgelerin bir kısmında aşırı yağışlara, bazılarında ise kuraklık ve orman yangınlarına neden olabiliyor.",
+   "url": "https://www.aa.com.tr/tr/dunya/asiri-sicaklik-kuraklik-ve-sel-riskleri-bolgelere-gore-buyuk-farklar-gosteriyor-/4166898",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:04+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Türkiye'de bu kış sıcaklıkların mevsim normallerinin üzerinde seyretmesi bekleniyor",
+   "ozet": "Türkiye'de bu kış hava sıcaklıklarının mevsim normallerinin 2 dereceye kadar üzerinde seyredeceği, şubatta ise birçok bölgede yağışların normallerin üzerine çıkacağı tahmin ediliyor.",
+   "url": "https://www.aa.com.tr/tr/gundem/turkiyede-bu-kis-sicakliklarin-mevsim-normallerinin-uzerinde-seyretmesi-bekleniyor/4166895",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:04+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İstanbul'da kasım ayında yağışlar önceki yıla göre yüzde 136 arttı",
+   "ozet": "İTÜ bünyesinde Avrupa Orta Vadeli Hava Tahminleri Merkezinin ERA5 verileri kullanılarak yapılan çalışmada, kentte yağış miktarı ortalaması 2025 Kasım'da 39,7, 2026 Kasım'da ise 93,5 milimetre olarak belirlendi.",
+   "url": "https://www.aa.com.tr/tr/gundem/istanbulda-kasim-ayinda-yagislar-onceki-yila-gore-yuzde-136-artti/4166896",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:04+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Küresel piyasalarda yüksek faiz dönemi dengeleri değiştiriyor",
+   "ozet": "ABD'de yüzde 2,2'nin üzerine çıkarak son 20 yılın zirvesini gören 10 yıllık reel faizler \"ucuz para\" dönemini kapatırken, tahviller yeniden hisse senetleriyle rekabet edebilecek düzeye geldi.",
+   "url": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-yuksek-faiz-donemi-dengeleri-degistiriyor/4166897",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:04+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Türkiye'den yılbaşı için 15 milyon dolarlık çiçek ihracatı",
+   "ozet": "Türkiye'den Noel ve yılbaşı için 70'ten fazla ülkeye 15 milyon dolarlık kesme çiçek ihracatı yapıldı.",
+   "url": "https://www.aa.com.tr/tr/ekonomi/turkiyeden-yilbasi-icin-15-milyon-dolarlik-cicek-ihracati/4166887",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T11:00+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "\"İmamoğlu çıkar amaçlı suç örgütü\" davasının mütalaasında \"örgütün İBB döneminde genişletildiği\" değerlendirmesi",
+   "ozet": "Mütalaada, \"Beylikdüzü döneminde oluşturulan örgütsel yapılanmanın İstanbul Büyükşehir Belediyesi döneminde genişletildiği anlaşılmıştır.\" denildi.",
+   "url": "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-orgutun-ibb-doneminde-genisletildigi-degerlendirmesi/4166884",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T10:59+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "TÜİK ilk kez Türkiye Gençlik Endeksi'ni açıkladı",
+   "ozet": "Türkiye İstatistik Kurumu (TÜİK), 2025 yılına ilişkin \"Türkiye Gençlik Endeksi\" sonuçlarını açıkladı.",
+   "url": "https://www.bloomberght.com/tuik-ilk-kez-turkiye-genclik-endeksi-ni-acikladi-3798466",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T10:59+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Ramazan ayı başlangıcı 2027. Ramazan ayı ne zaman başlıyor, ilk oruç hangi gün tutulacak?",
+   "ozet": "İslam aleminin heyecanla beklediği on bir ayın sultanı Ramazan ayı için 2027 yılı takvimi netleşti. Diyanet İşleri Başkanlığı tarafından yapılan kameri ay hesaplamalarına göre 2027 yılında Ramazan ayı şubat ayında başlayacak. Ramazan ayının",
+   "url": "https://www.ntv.com.tr/turkiye/galeri-ramazan-ayi-baslangici-2027-ramazan-ayi-ne-zaman-basliyor-ilk-oruc-hangi-gun-tutulacak-1756704",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T10:58+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Ankara'da 2 kardeşi yaralayan pitbullun sahiplerine hapis cezası",
+   "ozet": "Ankara'nın Etimesgut ilçesinde, 2 çocuğu yaralayan pitbull cinsi köpeğin sahipleri Tuğçe Özbek Erol ve annesi Ayşe Özbek'e, \"bilinçli taksirle birden fazla kişinin yaralanmasına neden olma\" suçundan 1 yıl 4'er ay hapis cezası verildi.",
+   "url": "https://www.aa.com.tr/tr/gundem/ankarada-2-kardesi-yaralayan-pitbullun-sahiplerine-hapis-cezasi/4166881",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T10:57+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Sezonun ilk seferine çıkan Turistik Doğu Ekspresi Erzincan'a ulaştı",
+   "ozet": "Tarihi Ankara Garı'ndan bu sezonun ilk seferine başlayarak Kars'a doğru yola çıkan Turistik Doğu Ekspresi, yaklaşık 18 saatlik yolculuğun ardından Erzincan'a ulaştı.",
+   "url": "https://www.aa.com.tr/tr/gundem/sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzincana-ulasti/4166877",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T10:55+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Bilim insanları, havadaki karbondioksitten geri dönüştürülebilir plastik üretmeyi başardı",
+   "ozet": "Japonya'da araştırmacılar, yüksek sıcaklık ve basınca ihtiyaç duymadan havadaki karbondioksiti kullanarak geri dönüştürülebilir plastik üretmenin yolunu buldu.",
+   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/bilim-insanlari-havadaki-karbondioksitten-geri-donusturulebilir-plastik-uretmeyi-basardi/4166876",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T10:55+03:00",
+   "sektor": true
+  },
+  {
+   "baslik": "TÜİK, Türkiye Gençlik Endeksi verilerini ilk kez açıkladı",
+   "ozet": "Türkiye'de 15-24 yaş grubu nüfusun toplam nüfus içindeki oranı 2020 yılında yüzde 15,4 iken 2025'te yüzde 14,8 olarak hesaplandı.",
+   "url": "https://www.aa.com.tr/tr/ekonomi/tuik-turkiye-genclik-endeksi-verilerini-ilk-kez-acikladi/4166862",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T10:50+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Tarımsal girdi enflasyonunda yükseliş hız kesmiyor",
+   "ozet": "Tarımsal girdi fiyat endeksi (Tarım-GFE) Ekim'de aylık bazda yüzde 3,64 artarken, yıllık bazda yüzde 34,43 yükseldi.",
+   "url": "https://www.bloomberght.com/tarimsal-girdi-enflasyonunda-yukselis-hiz-kesmiyor-3798464",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T10:49+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İngiltere ekonomisi üçüncü çeyrekte yüzde 0,6 büyüdü",
+   "ozet": "İngiltere ekonomisi, bu yılın üçüncü çeyreğinde bir önceki çeyreğe göre yüzde 0,6 büyüdü.",
+   "url": "https://www.aa.com.tr/tr/dunya/ingiltere-ekonomisi-ucuncu-ceyrekte-yuzde-0-6-buyudu/4166858",
+   "kaynak": "AA",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T10:48+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Mustafa Kamil Abitoğlu, MHK'deki görevinden istifa etti",
+   "ozet": "Türkiye Futbol Federasyonu Merkez Hakem Kurulu (MHK) üyesi Mustafa Kamil Abitoğlu, görevinden istifa ettiğini açıkladı.",
+   "url": "https://www.aa.com.tr/tr/spor/mustafa-kamil-abitoglu-mhkdeki-gorevinden-istifa-etti/4166857",
+   "kaynak": "AA",
+   "kategori": "spor",
+   "zaman": "2026-12-22T10:47+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Lise öğrencisi Rüya'dan 10 gündür haber yok: \"Kızımı alıkoyuyorlar\"",
+   "ozet": "Adana'da 16 yaşındaki Rüya B.'den 10 gündür haber alınamıyor. Rüya'nın annesi kızının alıkonulduğunu iddia edip yardım istedi.",
+   "url": "https://www.ntv.com.tr/turkiye/galeri-lise-ogrencisi-ruyadan-10-gundur-haber-yok-kizimi-alikoyuyorlar-1756700",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T10:44+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Van'da depremlerden etkilenenler kamu misafirhanelerinde ağırlanıyor",
+   "ozet": "Van'ın Muradiye ilçesinde meydana gelen depremlerden etkilenen vatandaşlar, barınma ve diğer ihtiyaçlarının karşılanması için kamu kurumlarına ait tesislerde misafir ediliyor.",
+   "url": "https://www.aa.com.tr/tr/gundem/vanda-depremlerden-etkilenenler-kamu-misafirhanelerinde-agirlaniyor/4166846",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T10:42+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "AJet, fabrika çıkışlı 4 uçağı daha filosuna kattı",
+   "ozet": "Fabrika çıkışlı uçaklarla filosunu gençleştirmeye ve büyütmeye devam eden AJet, biri Airbus A321neo, üçü Boeing 737-8 MAX olmak üzere 4 yeni uçağı daha filosuna dahil etti.",
+   "url": "https://www.aa.com.tr/tr/ekonomi/ajet-fabrika-cikisli-4-ucagi-daha-filosuna-katti/4166845",
+   "kaynak": "AA",
+   "kategori": "ekonomi",
+   "zaman": "2026-12-22T10:42+03:00",
+   "sektor": true
+  },
+  {
+   "baslik": "NBA'de Klay Thompson, kariyerinde 3 bin üç sayı isabetine ulaştı",
+   "ozet": "Amerikan Basketbol Ligi'nde (NBA) Miami Heat'in skorer oyuncusu Klay Thompson, üç sayılık atışlarda kariyerinde 3 bin isabete ulaştı.",
+   "url": "https://www.aa.com.tr/tr/spor/nbade-klay-thompson-kariyerinde-3-bin-uc-sayi-isabetine-ulasti/4166841",
+   "kaynak": "AA",
+   "kategori": "spor",
+   "zaman": "2026-12-22T10:41+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İngiltere'de tasarruf oranı üç yılın en düşük seviyesinde",
+   "ozet": "İngiltere'de hanehalkı tasarruf oranı, Orta Doğu'daki çatışmanın yol açtığı maliyet baskılarının kişisel mali durumları etkilemesiyle son üç yılın en düşük seviyesine geriledi.",
+   "url": "https://www.bloomberght.com/ingilterede-tasarruf-orani-uc-yilin-en-dusuk-seviyesinde-3798463",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T10:40+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Uzmanından viral enfeksiyon geçiren çocuklarda ateş takibi uyarısı",
+   "ozet": "Prof. Dr. Zeynep Gökçe Gayretli Aydın, ateşin yanı sıra öksürük, hapşırık, kas ağrısı, ishal ve kusma şikayetleri bulunan çocukların okula gönderilmeden önce en az 24 saat ateşsiz kalmaları gerektiğini söyledi.",
+   "url": "https://www.aa.com.tr/tr/gundem/uzmanindan-viral-enfeksiyon-geciren-cocuklarda-ates-takibi-uyarisi/4166839",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T10:38+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İKV ve KSO'dan Türkiye'nin \"Made in Europe\" kapsamına alınması çağrısı",
+   "ozet": "İktisadi Kalkınma Vakfı ve Kocaeli Sanayi Odası, Türkiye'nin AB Sanayi Hızlandırma Yasası'nda otomotiv başta olmak üzere stratejik sektörlerde kamu alımları ve destekleri için öngörülen Made in Europe kapsamına dahil edilmesi çağrısında bul",
+   "url": "https://www.aa.com.tr/tr/ekonomi/ikv-ve-ksodan-turkiyenin-made-in-europe-kapsamina-alinmasi-cagrisi/4166832",
+   "kaynak": "AA",
+   "kategori": "finans",
+   "zaman": "2026-12-22T10:35+03:00",
+   "sektor": true
+  },
+  {
+   "baslik": "Güney Kore Devlet Başkanı Lee, \"yabancı bir ülkeden haksız talepler\" eleştirilerine tepki gösterdi",
+   "ozet": "Güney Kore Devlet Başkanı Lee Jae Myung, Seul yönetiminin \"yabancı bir ülkeden haksız talepleri kabul etmekle suçlanmasının\" ulusal çıkarlara hizmet etmediğini belirtti.",
+   "url": "https://www.aa.com.tr/tr/dunya/guney-kore-devlet-baskani-lee-yabanci-bir-ulkeden-haksiz-talepler-elestirilerine-tepki-gosterdi/4166823",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T10:33+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Bangladeş'te hakkında idam kararı bulunan eski Başbakan Hasina'dan geri dönüş için yeni tarih",
+   "ozet": "Bangladeş'te hakkında idam kararı verilen eski Başbakan Şeyh Hasina Vecid, 25-27 Aralık tarihlerinde ülkesine döneceğini bildirdi.",
+   "url": "https://www.aa.com.tr/tr/dunya/bangladeste-hakkinda-idam-karari-bulunan-eski-basbakan-hasinadan-geri-donus-icin-yeni-tarih/4166821",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-22T10:33+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Kılıçdaroğlu'ndan adaylık mesajı. \"Delege gösterirse kabul ederim gemi güvenli limana varmadı\"",
+   "ozet": "Cumhuriyet Halk Partisi (CHP) Genel Başkanı Kemal Kılıçdaroğlu, kurultay sürecinde delegenin genel başkanlık için kendisini aday göstermesi durumunda kabul edeceğini söyledi.",
+   "url": "https://www.ntv.com.tr/turkiye/kilicdaroglundan-adaylik-mesaji-delege-gosterirse-kabul-ederim-gemi-guvenli-limana-varmadi-1756686",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T10:28+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Türkiye'de gelir dağılımı rakamları açıklandı",
+   "ozet": "Türkiye'de en yüksek gelire sahip yüzde 20'lik grubun toplam gelirden aldığı pay, bu yıl geçen yıla göre 0,4 puan azalarak yüzde 47,6'ya düşerken en düşük gelire sahip yüzde 20'lik grubun aldığı pay 0,1 puan azalışla yüzde 6,3 olarak kayıtl",
+   "url": "https://www.aa.com.tr/tr/ekonomi/turkiyede-gelir-dagilimi-rakamlari-aciklandi/4166808",
+   "kaynak": "AA",
+   "kategori": "ekonomi",
+   "zaman": "2026-12-22T10:28+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan bir petrol tankeri alev aldı",
+   "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda bir petrol tankerinin mayına çarparak alev aldığını duyurdu.",
+   "url": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi/4166806",
+   "kaynak": "AA",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T10:27+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "50 milyon lira para trafiği, 19 ölüm... Bodrum'daki faciada istenen cezalar belli oldu",
+   "ozet": "Bodrum'da 19 kaçak göçmenin yaşamını yitirdiği olayla ilgili hazırlanan iddianamede sanıklar için 11'er kez müebbet ve 200'er yıla kadar hapis cezası istendi.",
+   "url": "https://www.ntv.com.tr/turkiye/galeri-50-milyon-lira-para-trafigi-19-olum-bodrumdaki-faciada-istenen-cezalar-belli-oldu-1756691",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T10:25+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Neymar, Santos ile sözleşmesini 2027 sonuna kadar uzattı",
+   "ozet": "Brezilyalı yıldız futbolcu Neymar, Brezilya Serie A ekiplerinden Santos ile sözleşmesini 2027 yılının aralık ayı sonuna kadar uzattı.",
+   "url": "https://www.aa.com.tr/tr/spor/neymar-santos-ile-sozlesmesini-2027-sonuna-kadar-uzatti/4166802",
+   "kaynak": "AA",
+   "kategori": "spor",
+   "zaman": "2026-12-22T10:23+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "TÜSEDAD: Güncellenmeyen referans fiyat ticari dengeleri bozuyor",
+   "ozet": "TÜSEDAD, 1 Mayıs 2026'dan bu yana litre başına 24,30 TL seviyesinde uygulanan çiğ süt tavsiye fiyatının piyasa gerçeklerini yansıtmaktan uzaklaştığını belirterek Ulusal Süt Konseyi'ne fiyatı güncelleme çağrısında bulundu. Dernek, süt piyasa",
+   "url": "https://www.bloomberght.com/tusedad-guncellenmeyen-referans-fiyat-ticari-dengeleri-bozuyor-3798462",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T10:20+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Kumanda merkezinden izin istedi, tramvaydan inip yardımına koştu",
+   "ozet": "Kocaeli'de otomobilin çarptığı kediyi rayların üzerinde fark eden vatman, kumanda merkezinden izin alarak tramvayı durdurdu. Vatman, çevredekilerin yardımıyla yaralı kediyi güvenli alana taşındı",
+   "url": "https://www.ntv.com.tr/turkiye/video-kumanda-merkezinden-izin-istedi-tramvaydan-inip-yardimina-kostu-1756683",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T10:16+03:00",
+   "sektor": true
+  },
+  {
+   "baslik": "İstanbul'un dördüncü köprüsünde iki yaka birleşmek üzere",
+   "ozet": "İstanbul'un dördüncü köprüsü olarak nitelendirilen Sazlıdere Köprüsü'nde çalışmalar son aşamaya geldi.",
+   "url": "https://www.ntv.com.tr/turkiye/galeri-istanbulun-dorduncu-koprusunde-iki-yaka-birlesmek-uzere-1756677",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T10:16+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Blair ve Netanyahu'nun, İsrail yanlısı Ellison ailesini CBS ve CNN'i satın almaya teşvik ettiği iddiası",
+   "ozet": "ABD'li gazeteci Mehdi Hasan, eski İngiltere Başbakanı Tony Blair ile eski İsrail Başbakanı Binyamin Netanyahu'nun, \"İsrail yanlısı milyarder Ellison ailesini CBS ve CNN'i ele geçirmeye teşvik ettiği\" iddiasında bulundu.",
+   "url": "https://www.aa.com.tr/tr/dunya/blair-ve-netanyahunun-israil-yanlisi-ellison-ailesini-cbs-ve-cnni-satin-almaya-tesvik-ettigi-iddiasi/4166789",
+   "kaynak": "AA",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T10:15+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Sivasspor kupada Samsunspor'u konuk edecek",
+   "ozet": "Ekenler Beton Sivasspor, Ziraat Türkiye Kupası 5. eleme turunda yarın sahasında Samsunspor ile karşılaşacak.",
+   "url": "https://www.aa.com.tr/tr/spor/sivasspor-kupada-samsunsporu-konuk-edecek-/4166787",
+   "kaynak": "AA",
+   "kategori": "spor",
+   "zaman": "2026-12-22T10:15+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Tarımsal girdi fiyat endeksi ekimde yıllık bazda yüzde 34,43, aylık yüzde 3,64 arttı",
+   "ozet": "Tarımsal girdi fiyat endeksi (Tarım-GFE), ekim ayında yıllık bazda yüzde 34,43, aylık bazda yüzde 3,64 artış gösterdi.",
+   "url": "https://www.aa.com.tr/tr/ekonomi/tarimsal-girdi-fiyat-endeksi-ekimde-yillik-bazda-yuzde-34-43-aylik-yuzde-3-64-artti/4166785",
+   "kaynak": "AA",
+   "kategori": "ekonomi",
+   "zaman": "2026-12-22T10:12+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Maradona'nın ölümünde yargı süreci sona eriyor: İhmal mi, doğal ölüm mü?",
+   "ozet": "Arjantinli futbol efsanesi Diego Maradona'nın 2020'deki ölümüne ilişkin yeniden görülen davada mahkeme bugün kararını açıklıyor.",
+   "url": "https://www.ntv.com.tr/dunya/galeri-maradonanin-olumunde-yargi-sureci-sona-eriyor-ihmal-mi-dogal-olum-mu-1756681",
+   "kaynak": "NTV",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T10:11+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Ankara merkezli 5 ilde yasa dışı bahis operasyonu: 7 gözaltı kararı",
+   "ozet": "Ankara merkezli 5 ilde yasa dışı bahis soruşturmasında 7 şüpheli hakkında gözaltı kararı çıkarıldı.",
+   "url": "https://www.ntv.com.tr/turkiye/ankara-merkezli-5-ilde-yasa-disi-bahis-operasyonu-7-gozalti-karari-1756682",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T10:10+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Finansal hizmetler güveninde düşüş Aralık'ta da sürdü",
+   "ozet": "Aralık ayında finansal hizmetler güven endeksi (FHGE), bir önceki aya göre 3,4 puan azalarak 151,6 seviyesinde gerçekleşti.",
+   "url": "https://www.bloomberght.com/finansal-hizmetler-guveninde-dusus-aralikta-da-surdu-3798461",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T10:08+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İsrail basını: Genelkurmay Başkanı, Netanyahu'nun İran'a saldırı hazırlığı talimatına karşı çıktı",
+   "ozet": "İsrail Genelkurmay Başkanı Eyal Zamir'in, eski Başbakan Netanyahu'nun görevini devretmesinden bir gün önce \"İran'a birkaç gün içinde saldırı düzenlenmesine yönelik hazırlık yapılması\" yönünde verdiği talimata karşı çıkarak uygulamadığı beli",
+   "url": "https://www.aa.com.tr/tr/dunya/israil-basini-genelkurmay-baskani-netanyahunun-irana-saldiri-hazirligi-talimatina-karsi-cikti-/4166777",
+   "kaynak": "AA",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T10:04+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Güncel altın fiyatları: 22 Aralık 2026 Salı gram ve çeyrek altın ne kadar oldu?",
+   "ozet": "Altının onsu 22 Aralık 2026 Salı günü 3,595 dolardan işlem görürken gram altın 5.953,75 TL olarak güne başladı. Çeyrek altın 9.734,37 liradan Cumhuriyet altını ise 38.818,42 liradan işlem görüyor. Altın fiyatlarındaki son gelişmeler hakkınd",
+   "url": "https://www.bloomberght.com/guncel-altin-fiyatlari-22-aralik-2026-sali-gram-ve-ceyrek-altin-ne-kadar-oldu-pkh1-3798452",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T10:00+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Gelir dağılımında ılımlı iyileşme",
+   "ozet": "Türkiye'de en yüksek gelir grubunun toplam gelirden aldığı pay 0,4 puan azalarak yüzde 47,6'ya, en düşük gelir grubunun payı ise 0,1 puan azalarak yüzde 6,3'e geriledi.",
+   "url": "https://www.bloomberght.com/gelir-dagiliminda-ilimli-iyilesme-3798451",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T09:59+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Borsa güne düşüşle başladı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,15 düşüşle 11.081,45 puandan başladı.",
+   "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4166770",
+   "kaynak": "AA",
+   "kategori": "finans",
+   "zaman": "2026-12-22T09:58+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Kanada neden vatandaşlarından nakit para bulundurmalarını istiyor?",
+   "ozet": "Kanada'da devlet yetkilileri, finans kuruluşlarına yönelik yapay zeka destekli siber saldırı endişesinin artması üzerine sisteme güveni artırıcı açıklamalar yapmaya devam ediyor.",
+   "url": "https://www.bbc.com/turkce/articles/cm4ggd2vd4d9o?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Türkçe",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T09:57+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Bakan Bayraktar'dan \"doğalgazın kalitesi düşük, ısıtmıyor\" iddialarına yanıt",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, doğalgazın kalitesinin düşük olduğu ve ısıtmadığı yönündeki iddiaları yalanladı.",
+   "url": "https://www.ntv.com.tr/turkiye/bakan-bayraktardan-dogalgazin-kalitesi-dusuk-isitmiyor-iddialarina-yanit-1756674",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T09:51+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "DEİK Başkanı Olpak: Made in Europe yaklaşımı Türkiye'yi de kapsamalı",
+   "ozet": "DEİK Başkanı Olpak, Made in Europe yaklaşımının Türkiye'yi de kapsayan bir işbirliği modeliyle ilerlemesini tercih ettiklerini belirterek, Türkiye'nin dışarıda bırakılması halinde Made in Türkiye yaklaşımının doğal olduğunu söyledi.",
+   "url": "https://www.aa.com.tr/tr/ekonomi/deik-baskani-olpak-made-in-europe-yaklasimi-turkiyeyi-de-kapsamali/4166762",
+   "kaynak": "AA",
+   "kategori": "finans",
+   "zaman": "2026-12-22T09:49+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "ABD, İngiltere vatandaşı 4 \"Palestine Action\" üyesine vize kısıtlaması getirdi",
+   "ozet": "ABD, İngiltere'de İsrail'le iş yapan şirketlere yönelik eylemlerinin ardından yasaklı örgütler listesine alınan \"Palestine Action\" üyesi 4 İngiltere vatandaşına vize kısıtlaması getirdi.",
+   "url": "https://www.aa.com.tr/tr/dunya/abd-ingiltere-vatandasi-4-palestine-action-uyesine-vize-kisitlamasi-getirdi/4166759",
+   "kaynak": "AA",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T09:49+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Eisenkot, görev tesliminde Netanyahu'nun kendisini İran'a saldırı planına ilişkin bilgilendirmediğini söyledi",
+   "ozet": "İsrail Başbakanı Gadi Eisenkot, eski Başbakan Binyamin Netanyahu'nun görevi devrederken İran'a karşı ABD ile olası ortak askeri saldırı planları hakkında kendisini bilgilendirmediğini söyledi.",
+   "url": "https://www.aa.com.tr/tr/dunya/eisenkot-gorev-tesliminde-netanyahunun-kendisini-irana-saldiri-planina-iliskin-bilgilendirmedigini-soyledi/4166760",
+   "kaynak": "AA",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T09:49+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İsrail Başbakanı Eisenkot, ABD Başkanı Trump ile görüşmek üzere Florida'ya gitti",
+   "ozet": "İsrail Başbakanı Gadi Eisenkot, ABD Başkanı Donald Trump ile Florida'daki Mar-a-Lago malikanesinde görüşmek üzere ABD'ye gitti.",
+   "url": "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-abd-baskani-trump-ile-gorusmek-uzere-floridaya-gitti/4166761",
+   "kaynak": "AA",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T09:49+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "\"Dünyanın en tuhaf yarışı\". Günlerce acı içinde koşuyorlar",
+   "ozet": "Koşucuların aynı rota üzerinde her saat başı 6 bin 706 metrelik parkuru tamamlamak zorunda olduğu, \"dünyanın en tuhaf yarışı\" Backyard Ultra, Hong Kong'da yine atletlere zor anlar yaşatıyor.",
+   "url": "https://www.ntv.com.tr/dunya/galeri-dunyanin-en-tuhaf-yarisi-gunlerce-aci-icinde-kosuyorlar-1756672",
+   "kaynak": "NTV",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T09:48+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İBB davasının 1.234 sayfalık mütalaası mahkemeye sunuldu",
+   "ozet": "İstanbul Büyükşehir Belediyesi'nde (İBB) yolsuzluk iddiasıyla açılan ve Ekrem İmamoğlu dahil 400'ü aşkın sanığın yargılandığı davada savcılık, esas hakkındaki mütalaasını mahkemeye sundu.",
+   "url": "https://www.bbc.com/turkce/articles/c6kggwqnevdko?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Türkçe",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T09:46+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "AMB yetkilisinden 2027 için daha fazla faiz artışı sinyali",
+   "ozet": "Avrupa Merkez Bankası Yönetim Konseyi üyesi Martins Kazaks'a göre, enflasyon görünümüne ilişkin tehlikeler devam ettiği için Avrupa Merkez Bankası'nın faiz oranlarını yeni yılda daha da artırması gerekebilir.",
+   "url": "https://www.bloomberght.com/amb-yetkilisinden-2027-icin-daha-fazla-faiz-artisi-sinyali-3798448",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T09:45+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Altın fiyatı petrol kıskacında",
+   "ozet": "Yükselen petrol fiyatlarının altını baskılaması, Fed'in yeni yılki para politikasında belirleyici olacak.",
+   "url": "https://www.bloomberght.com/altin-fiyati-petrol-kiskacinda-3798449",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T09:45+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İran'dan enerji tasarrufu için Aralık ayında üçüncü kez kapanma kararı",
+   "ozet": "İran yönetimi, Aralık ayında üçüncü kez enerji tasarrufu amacıyla ulusal ölçekte kapanmaya gitti. Tahran yönetimi 9 ve 12 Aralık tarihlerinde de ülke genelinde kamu kurumlarının kapatılması kararı almıştı.",
+   "url": "https://www.bbc.com/turkce/articles/cq39g23wmkejo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Türkçe",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T09:40+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "ABD'den ulusal güvenlik gerekçesiyle antrasit kömürü ithalatına yüzde 100 gümrük vergisi",
+   "ozet": "ABD Başkanı Donald Trump, ulusal güvenlik gerekçesiyle antrasit kömürü ithalatına yüzde 100 gümrük vergisi uygulanmasını öngören kararnameyi imzaladı.",
+   "url": "https://www.aa.com.tr/tr/ekonomi/abdden-ulusal-guvenlik-gerekcesiyle-antrasit-komuru-ithalatina-yuzde-100-gumruk-vergisi/4166746",
+   "kaynak": "AA",
+   "kategori": "ekonomi",
+   "zaman": "2026-12-22T09:39+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Motorine zam yapıldı",
+   "ozet": "Motorinin litresine ortalama 3 lira 20 kuruş zam geldi. Zamlı fiyatlar itibarıyla pompaya yansıdı.",
+   "url": "https://www.bloomberght.com/motorine-zam-yapildi-3798447",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T09:39+03:00",
+   "sektor": true
+  },
+  {
+   "baslik": "UKMTO: Irak'ın güneyindeki El-Fav kenti açıklarında bir petrol tankeri vuruldu",
+   "ozet": "İngiltere Deniz Ticareti Operasyonları (UKMTO), Irak'ın güneyindeki El-Fav kenti açıklarında Basra Körfezi'nde bir petrol tankerinin kaynağı belirsiz mühimmatla vurulduğunu duyurdu.",
+   "url": "https://www.aa.com.tr/tr/dunya/ukmto-irakin-guneyindeki-el-fav-kenti-aciklarinda-bir-petrol-tankeri-vuruldu-/4166744",
+   "kaynak": "AA",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T09:37+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İsrail'in ateşkese rağmen Gazze'ye saldırılarında 1 Filistinli hayatını kaybetti",
+   "ozet": "İsrail ordusunun ateşkese rağmen Gazze Şeridi'nin çeşitli bölgelerine düzenlediği saldırılarda 1 kişi yaşamını yitirdi, çok sayıda kişi yaralandı.",
+   "url": "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-saldirilarinda-1-filistinli-hayatini-kaybetti/4166741",
+   "kaynak": "AA",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T09:34+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Petrolde yönü Trump-Eisenkot görüşmesi belirleyecek",
+   "ozet": "Petrol fiyatları, dört günlük yükselişin ardından geriledi. Hürmüz Boğazı'nda gemilere yönelik saldırılar ve İsrail'in yeni lideri ile ABD Başkanı Donald Trump arasındaki görüşme petrolün yeni yönünü belirleyecek.",
+   "url": "https://www.bloomberght.com/petrolde-yonu-trump-eisenkot-gorusmesi-belirleyecek-3798445",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T09:32+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Dolar ve Euro kuru bugün ne kadar oldu? 22 Aralık 2026 döviz fiyatları…",
+   "ozet": "Serbest piyasada dolar 51.4678 liradan güne başladı. Euro ise 55.0237 lirayı gördü. Dolar, euro ve diğer döviz kurlarıyla ile ilgili en son gelişmeler hakkında aradığınız tüm detayları; 1 dolar/euro kaç TL, dolar/euro ne kadar? gibi merak e",
+   "url": "https://www.bloomberght.com/dolar-ve-euro-kuru-bugun-ne-kadar-oldu-22-aralik-2026-doviz-fiyatlari-pkh2-3798443",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T09:30+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Yarıyıl tatili ne zaman, okullar ne zaman kapanacak? 2026-2027 MEB sömestr tatili takvimi",
+   "ozet": "İlkokul, ortaokul ve lise sıralarında eğitim gören milyonlarca öğrenci, 2026-2027 eğitim öğretim yılının ilk yarısının ne zaman sona ereceğini merak ediyor. Milli Eğitim Bakanlığı'nın (MEB) çalışma takvimine göre birinci dönem ocak ayında t",
+   "url": "https://www.ntv.com.tr/turkiye/galeri-yariyil-tatili-ne-zaman-okullar-ne-zaman-kapanacak-2026-2027-meb-somestr-tatili-takvimi-1756665",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T09:25+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Gençlerbirliği, Ziraat Türkiye Kupası'nda yarın Bandırmaspor'a konuk olacak",
+   "ozet": "Gençlerbirliği, Ziraat Türkiye Kupası 5. eleme turunda yarın deplasmanda Bandırmaspor ile karşılaşacak.",
+   "url": "https://www.aa.com.tr/tr/spor/genclerbirligi-ziraat-turkiye-kupasinda-yarin-bandirmaspora-konuk-olacak/4166729",
+   "kaynak": "AA",
+   "kategori": "spor",
+   "zaman": "2026-12-22T09:19+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Hollanda, ABD'nin MATCH Yasası'nın uygulanmasına AB ortaklarıyla karşı çıkacak",
+   "ozet": "Hollanda hükümeti, ABD Kongresinin Hollandalı çip üretim teknolojileri firması ASML'nin Çin'e satışlarının kısıtlanmasının önünü açan MATCH Yasası'nı kabul etmesine tepki göstererek yasanın uygulanmasına AB ortaklarıyla karşı çıkacağını duy",
+   "url": "https://www.aa.com.tr/tr/dunya/hollanda-abdnin-match-yasasinin-uygulanmasina-ab-ortaklariyla-karsi-cikacak/4166728",
+   "kaynak": "AA",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T09:17+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Bitcoin, 45.000 doların altına geriledi: ETF çıkışları sürüyor",
+   "ozet": "",
+   "url": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-45000-dolarn-altna-geriledi-etf-ckslar-suruyor-4202201",
+   "kaynak": "Investing.com",
+   "kategori": "kripto",
+   "zaman": "2026-12-22T09:15+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "ABD'den Suudi Arabistan'a yaklaşık 12 milyar dolarlık uydu sistemi satışına onay",
+   "ozet": "ABD, Suudi Arabistan'a yaklaşık 12 milyar dolar değerinde balistik füze erken uyarı ve uydu haberleşme sistemiyle ilgili ekipmanların satışına onay verdiğini bildirdi.",
+   "url": "https://www.aa.com.tr/tr/dunya/abdden-suudi-arabistana-yaklasik-12-milyar-dolarlik-uydu-sistemi-satisina-onay/4166725",
+   "kaynak": "AA",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T09:14+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Galatasaray, Türkiye Kupası'nda yarın Muşspor'u ağırlayacak",
+   "ozet": "Galatasaray, Ziraat Türkiye Kupası'nın 5. eleme turunda yarın Nesine 2. Lig ekibi Muşspor'u konuk edecek.",
+   "url": "https://www.aa.com.tr/tr/spor/galatasaray-turkiye-kupasinda-yarin-mussporu-agirlayacak/4166724",
+   "kaynak": "AA",
+   "kategori": "spor",
+   "zaman": "2026-12-22T09:14+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Fed, büyük bankaların ek sermaye gerekliliğini mevcut seviyesinde tutacak",
+   "ozet": "ABD Merkez Bankası (Fed), en büyük ve en karmaşık bankalara yönelik ek sermaye gerekliliğinin 2027 sonuna kadar 2026 seviyelerinde tutulacağını duyurdu.",
+   "url": "https://www.bloomberght.com/fed-buyuk-bankalarin-ek-sermaye-gerekliligini-mevcut-seviyesinde-tutacak-3798440",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T09:08+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Küresel piyasalarda çip kısıtlamaları risk iştahını törpülüyor",
+   "ozet": "Küresel piyasalarda, ABD Temsilciler Meclisinin Çin'e çip ihracatına yönelik kısıtlamaları sıkılaştırmayı öngören yasa tasarısını kabul etmesiyle risk iştahı zayıfladı.",
+   "url": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-cip-kisitlamalari-risk-istahini-torpuluyor/4166717",
+   "kaynak": "AA",
+   "kategori": "finans",
+   "zaman": "2026-12-22T09:06+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Konya'da altı katlı binada çökme: Bir kişi hayatını kaybetti",
+   "ozet": "Konya'da altı katlı binadaki çökme sonucu bir kişi hayatını kaybetti. Toplam 11 kişi enkazdan çıkarılırken, göçük altında bir kişi daha bulunuyor.",
+   "url": "https://www.bbc.com/turkce/articles/cqd00518dprjo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Türkçe",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T09:03+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Bugün kriptoda yaşananlar",
+   "ozet": "Bugün kriptoda neler olduğunu bilmeniz mi gerekiyor? Bitcoin fiyatını, blockchain’i, DeFi’yi, Web3’ü ve kripto düzenlemelerini etkileyen günlük trendler ve olaylarla ilgili son haberler burada.",
+   "url": "https://cointelegraph-tr.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "kaynak": "Cointelegraph TR",
+   "kategori": "kripto",
+   "zaman": "2026-12-22T09:00+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İBB'ye kripto para soruşturmasında ikinci dalga operasyon",
+   "ozet": "İstanbul Büyükşehir Belediyesi'ne yönelik kripto para soruşturmasında ikinci dalga operasyon yapıldı. Başsavcılık 34 şüpheli hakkında gözaltı kararı verdi.",
+   "url": "https://www.ntv.com.tr/turkiye/ibbye-kripto-para-sorusturmasinda-ikinci-dalga-operasyon-1756658",
+   "kaynak": "NTV",
+   "kategori": "kripto",
+   "zaman": "2026-12-22T08:59+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Küresel piyasalarda çip kontrolleri baskısı",
+   "ozet": "İki yeni AI modeli tanıtan Anthropic'in hisseleri, Nasdaq 100'e dahil edilmesinin ardından sert düştü. Asya piyasalarında rotasyon satışı yaşanırken çip hisseleri düşüşe öncülük etti.",
+   "url": "https://www.bloomberght.com/kuresel-piyasalarda-cip-kontrolleri-baskisi-3798438",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T08:59+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Konya'daki çöken binadan böyle çıkarıldı",
+   "ozet": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, ikisi çocuk 9 kişi sağ kurtarıldı. Enkaz altındaki 3 kişi için kurtarma çalışmaları devam ediyor.",
+   "url": "https://www.ntv.com.tr/turkiye/video-konyadaki-coken-binadan-boyle-cikarildi-1756657",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T08:44+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "UEA Başkanı Birol: Uluslararası Elektrifikasyon Zirvesi düzenlenecek",
+   "ozet": "Uluslararası Enerji Ajansı (UEA) Başkanı Fatih Birol bazı ortak ülkelerle birlikte dünyadaki ilk uluslararası elektrifikasyon zirvesini düzenleyeceğini açıkladı.",
+   "url": "https://www.bloomberght.com/uea-baskani-birol-uluslararasi-elektrifikasyon-zirvesi-duzenlenecek-3798437",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T08:41+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Meteorolojiden 6 il için alarm. Kuvvetli sağanak ve fırtına vuracak",
+   "ozet": "Yurdun batısında etkili olan kuvvetli yağışlarla birlikte 6 il için sarı kodlu uyarı verildi. Lodosla birlikte Mısır üzerinden gelen çöl tozu nedeniyle de hava kalitesi hassas seviyeye indi.",
+   "url": "https://www.ntv.com.tr/turkiye/galeri-meteorolojiden-6-il-icin-alarm-kuvvetli-saganak-ve-firtina-vuracak-1756649",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T08:39+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İstanbullular dikkat: En yoğun yollardan birinde sol şeritler trafiğe kapatıldı",
+   "ozet": "İstanbul trafiğinin en yoğun olduğu noktalardan O-3 Karayolu'nda 30 gün sürecek çalışma dün gece başladı.",
+   "url": "https://www.ntv.com.tr/turkiye/istanbullular-dikkat-en-yogun-yollardan-birinde-sol-seritler-trafige-kapatildi-1756656",
+   "kaynak": "NTV",
+   "kategori": "turkiye",
+   "zaman": "2026-12-22T08:38+03:00",
+   "sektor": true
+  },
+  {
+   "baslik": "Morgan Stanley'den ABD hisseleri için iyimser analiz",
+   "ozet": "Morgan Stanley'den Mike Wilson son dönemdeki düşüşün 2027'de büyük bir ralliye zemin hazırladığını belirterek ABD hisseleri için \"çok iyimser\" olduğunu söyledi.",
+   "url": "https://www.bloomberght.com/morgan-stanley-den-abd-hisseleri-icin-iyimser-analiz-3798436",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T08:33+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "AB, çip ihracat kontrol yasasına tepkili",
+   "ozet": "ABD Kongresi Çin'e çip ihracatına yönelik önlemleri sıkılaştıran yasayı kabul etti.",
+   "url": "https://www.bloomberght.com/ab-cip-ihracat-kontrol-yasasina-tepkili-3798435",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T08:25+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "ABD Kongresi Çin'e çip kısıtlamalarını onayladı",
+   "ozet": "ABD Kongresi, Çin'in yapay zeka çiplerine ve gelişmiş çip üretim ekipmanlarına erişimine daha sert kısıtlamalar getiren yasa tasarısını onaylayarak Başkan Donald Trump'ın imzasına gönderdi.",
+   "url": "https://www.bloomberght.com/abd-kongresi-cin-e-cip-kisitlamalarini-onayladi-3798434",
+   "kaynak": "Bloomberg HT",
+   "kategori": "finans",
+   "zaman": "2026-12-22T08:14+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Liberman: Netanyahu İran'a saldırı için yasa dışı emir verdi",
+   "ozet": "İsrail Savunma Bakanı Avigdor Liberman, eski Başbakan Binyamin Netanyahu'nun İran'a saldırıya ilişkin yasa dışı bir emir verdiğini belirtti.",
+   "url": "https://www.ntv.com.tr/dunya/liberman-netanyahu-irana-saldiri-icin-yasa-disi-emir-verdi-1756643",
+   "kaynak": "NTV",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T08:07+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "BitGo, başarısız birleşme nedeniyle Galaxy Digital’e karşı 100 milyon dolarlık kararı kazandı",
+   "ozet": "Delaware yargıcı, Galaxy’nin BitGo’nun mali tablolarının SEC muhasebe rehberine uymadığı yönündeki iddiasını reddetti.",
+   "url": "https://cointelegraph-tr.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "kaynak": "Cointelegraph TR",
+   "kategori": "kripto",
+   "zaman": "2026-12-22T06:36+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İran'dan Kuveyt'e saldırı. \"ABD'ye ait Patriot mevzisini hedef aldık\"",
+   "ozet": "İran, ABD ordusunun ülkenin Cask bölgesine yönelik başarısız bir saldırı girişiminde bulunduğu öne sürülerek, Kuveyt'teki ABD'ye ait Patriot mevzisinin füzelerle hedef alındığı bildirildi.",
+   "url": "https://www.ntv.com.tr/dunya/irandan-kuveyte-saldiri-abdye-ait-patriot-mevzisini-hedef-aldik-1756633",
+   "kaynak": "NTV",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T06:14+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Nvidia CEO'su Huang, çalışanlarının güvenini yeniden kazanmak için çalışacağını belirtti",
+   "ozet": "Nvidia Üst Yöneticisi (CEO) Jensen Huang, çalışanlarına gönderdiği yıl sonu mesajında, çalışanlarının güvenini yeniden kazanmak ve şirketi daha da güçlendirmek için \"yorulmadan\" çalışacağını bildirdi.",
+   "url": "https://www.aa.com.tr/tr/dunya/nvidia-ceosu-huang-calisanlarinin-guvenini-yeniden-kazanmak-icin-calisacagini-belirtti-/4166675",
+   "kaynak": "AA",
+   "kategori": "dunya",
+   "zaman": "2026-12-22T04:12+03:00",
    "sektor": false
   },
   {
@@ -68,7 +1058,7 @@
    "ozet": "Rusya Devlet Başkanı Vladimir Putin, Bağımsız Devletler Topluluğu ülkeleri arasında ortak üretim zincirlerinin oluşturulması ve yapay zeka dahil yüksek teknoloji alanlarında işbirliğinin geliştirilmesi gerektiğini söyledi.",
    "url": "https://www.aa.com.tr/tr/dunya/putin-bdt-ulkeleri-arasindaki-isbirliginin-guclendirilmesi-cagrisinda-bulundu/4166673",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-22T04:10+03:00",
    "sektor": false
   },
@@ -77,7 +1067,7 @@
    "ozet": "Lübnan'da hükümetin Hizbullah'a ait patlayıcılara ilişkin dosyayı Adalet Konseyine sevk etme kararını protesto eden Hizbullah destekçileri, gösterilerin 21. gününde başkent Beyrut'ta bazı yolları trafiğe kapattı.",
    "url": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrutta-bazi-yollari-trafige-kapatarak-gosterilerini-surdurdu/4166672",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-22T04:08+03:00",
    "sektor": false
   },
@@ -86,7 +1076,7 @@
    "ozet": "Lübnan'da hükümetin, Hizbullah'a ait olduğu belirtilen patlayıcı yüklü kamyonla ilgili davayı Yüksek Yargı Konseyine sevk etme kararına karşı çıkan örgüt destekçilerinin gösterileri, Noel ve yılbaşı tatili öncesinde turizm sektörünü olumsuz",
    "url": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-gosterileri-turizm-sektorunu-olumsuz-etkiledi/4166671",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-22T04:04+03:00",
    "sektor": true
   },
@@ -118,38 +1108,20 @@
    "sektor": false
   },
   {
-   "baslik": "SpaceX, Ay'a dönüş projesinde kullanılacak Starship Flight 16 isimli uzay aracını başarıyla fırlattı",
-   "ozet": "ABD merkezli SpaceX şirketi, Starship Flight 16 isimli yaklaşık 40 katlı bina yüksekliğindeki uzay aracını Teksas'taki uzay üssünden başarıyla fırlattı.",
-   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-aya-donus-projesinde-kullanilacak-starship-flight-16-isimli-uzay-aracini-basariyla-firlatti/4166667",
-   "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-22T03:19+03:00",
-   "sektor": false
-  },
-  {
    "baslik": "Fed, büyük bankalara yönelik ek sermaye gerekliliğini 2027 sonuna kadar mevcut seviyesinde tutacak",
    "ozet": "ABD Merkez Bankası (Fed), en büyük ve en karmaşık bankalara yönelik ek sermaye gerekliliğinin 2027 sonuna kadar 2026 seviyelerinde tutulacağını duyurdu.",
    "url": "https://www.aa.com.tr/tr/ekonomi/fed-buyuk-bankalara-yonelik-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak/4166665",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "finans",
    "zaman": "2026-12-22T03:15+03:00",
    "sektor": false
   },
   {
-   "baslik": "Sağlık Bakanlığı 8 bin 939 sürekli işçi alımı yapacak",
-   "ozet": "Sağlık Bakanlığınca, taşra teşkilatındaki çeşitli pozisyonlar için 8 bin 939 sürekli işçi alımı yapılacak.",
-   "url": "https://www.aa.com.tr/tr/gundem/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak/4166664",
+   "baslik": "ABD Temsilciler Meclisinden çiplerle ilgili yasa tasarılarına onay",
+   "ozet": "ABD Temsilciler Meclisi, Çin'in gelişmiş yapay zeka çiplerine erişimini kısıtlamayı amaçlayan bir dizi ihracat kontrolü düzenlemesine onay verdi.",
+   "url": "https://www.aa.com.tr/tr/ekonomi/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay/4166661",
    "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-22T03:14+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Anthropic, Claude Opus ve Sonnet modellerinin yeni sürümlerini kullanıma sundu",
-   "ozet": "ABD merkezli yapay zeka şirketi Anthropic, kodlama, analiz ve tasarım alanlarında daha gelişmiş yetenekler sunan ve yüksek riskli alanlarda kötüye kullanıma karşı güvenlik önlemleri içeren Claude Opus 5.6 ve Claude Sonnet 5.6 modellerini ta",
-   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claude-opus-ve-sonnet-modellerinin-yeni-surumlerini-kullanima-sundu/4166663",
-   "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "ekonomi",
    "zaman": "2026-12-22T03:13+03:00",
    "sektor": false
   },
@@ -158,27 +1130,9 @@
    "ozet": "ABD'de çocuklara yönelik 9 milyondan fazla \"Trump Hesapları\"na (Trump Accounts), iş insanı Elon Musk ve şirketi SpaceX tarafından bağışlanan SpaceX hisseleri yatırıldı.",
    "url": "https://www.aa.com.tr/tr/dunya/elon-musktan-abddeki-cocuklara-yonelik-9-milyondan-fazla-trump-hesaplarina-hisse-bagisi/4166662",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-22T03:13+03:00",
    "sektor": false
-  },
-  {
-   "baslik": "ABD Temsilciler Meclisinden çiplerle ilgili yasa tasarılarına onay",
-   "ozet": "ABD Temsilciler Meclisi, Çin'in gelişmiş yapay zeka çiplerine erişimini kısıtlamayı amaçlayan bir dizi ihracat kontrolü düzenlemesine onay verdi.",
-   "url": "https://www.aa.com.tr/tr/dunya/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay/4166661",
-   "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-22T03:13+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Çatı çöktü, molozlar sokağa savruldu. 4 katlı bina tahliye edildi",
-   "ozet": "Ümraniye’de 4 katlı binanın çatısından kopan beton parçalarının sokağa düştü. Park halindeki 3 otomobilde hasar meydana gelirken, bina tedbir amacıyla tahliye edildi.",
-   "url": "https://www.ntv.com.tr/turkiye/cati-coktu-molozlar-sokaga-savruldu-4-katli-bina-tahliye-edildi-1756628",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-22T03:02+03:00",
-   "sektor": true
   },
   {
    "baslik": "Bangladeş bankaları siber saldırı korkularının ardından çevrimiçi hizmetleri yeniden sunmaya başladı",
@@ -187,15 +1141,6 @@
    "kaynak": "Cointelegraph TR",
    "kategori": "kripto",
    "zaman": "2026-12-22T02:56+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Tüfek saçmaları okul servisine isabet etti. 8 yaşındaki Sümeyye hayatını kaybetti",
-   "ozet": "Van'ın Edremit ilçesinde kazara ateş alan av tüfeğinden çıkan saçmanın isabet ettiği 8 yaşındaki öğrenci hayatını kaybetti.",
-   "url": "https://www.ntv.com.tr/turkiye/tufek-sacmalari-okul-servisine-isabet-etti-8-yasindaki-sumeyye-hayatini-kaybetti-1756627",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-22T02:27+03:00",
    "sektor": false
   },
   {
@@ -208,20 +1153,11 @@
    "sektor": false
   },
   {
-   "baslik": "Bartın'daki maden faciasında ölü sayısı 4'e yükseldi",
-   "ozet": "Bartın'ın Amasra ilçesindeki maden ocağında meydana gelen göçükte yaralanan madencilerden biri, hastanede 14 gün sonra hayatını kaybetti. Olayda hayatını kaybeden madenci sayısı 4'e yükseldi.",
-   "url": "https://www.ntv.com.tr/turkiye/bartindaki-maden-faciasinda-olu-sayisi-4e-yukseldi-1756626",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-22T01:56+03:00",
-   "sektor": false
-  },
-  {
    "baslik": "Kuveyt ordusu, füze ve İHA saldırılarını önlemeye çalıştığını duyurdu",
    "ozet": "Kuveyt ordusu, hava savunma sistemlerinin füze ve insansız hava aracı (İHA) saldırılarını önlemeye çalıştığını bildirdi.",
    "url": "https://www.aa.com.tr/tr/dunya/kuveyt-ordusu-fuze-ve-iha-saldirilarini-onlemeye-calistigini-duyurdu/4166634",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-22T01:21+03:00",
    "sektor": false
   },
@@ -230,16 +1166,7 @@
    "ozet": "Yemen'deki İran destekli Husilerin hedefindeki Suudi Arabistan'ın doğu bölgesinde saldırı tehdidine karşı erken uyarı sisteminin devreye alındığı bildirildi.",
    "url": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-dogu-bolgesinde-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi/4166633",
    "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-22T01:20+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Bugün kriptoda yaşananlar",
-   "ozet": "Bugün kriptoda neler olduğunu bilmeniz mi gerekiyor? Bitcoin fiyatını, blockchain’i, DeFi’yi, Web3’ü ve kripto düzenlemelerini etkileyen günlük trendler ve olaylarla ilgili son haberler burada.",
-   "url": "https://cointelegraph-tr.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "kaynak": "Cointelegraph TR",
-   "kategori": "kripto",
+   "kategori": "dunya",
    "zaman": "2026-12-22T01:20+03:00",
    "sektor": false
   },
@@ -250,24 +1177,6 @@
    "kaynak": "Investing.com",
    "kategori": "kripto",
    "zaman": "2026-12-22T01:03+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "İBB'ye yönelik yolsuzluk davasında İmamoğlu için 377 yıl hapis cezası istendi",
-   "ozet": "İBB'ye yönelik yolsuzluk davasında Ekrem İmamoğlu için 377 yıla kadar hapis cezası istendi.",
-   "url": "https://www.ntv.com.tr/turkiye/ibbye-yonelik-yolsuzluk-davasinda-imamoglu-icin-377-yil-hapis-cezasi-istendi-1756616",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-22T00:47+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Konya'da 6 katlı bir bina kısmen çöktü",
-   "ozet": "Konya'nın Karatay ilçesinde 6 katlı bir binada kısmen çökme meydana geldi. 7 kişi sağ kurtarılırken 1 kişi hayatını kaybetti.",
-   "url": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu/4166588",
-   "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-22T00:10+03:00",
    "sektor": false
   },
   {
@@ -293,17 +1202,8 @@
    "ozet": "Oscar ödüllü İspanyol aktör Javier Bardem, eski İsrail Başbakanı Binyamin Netanyahu'nun yolsuzluk ve insanlığa karşı işlediği suçlar nedeniyle yargılanması gerektiğini belirtti.",
    "url": "https://www.aa.com.tr/tr/dunya/ispanyol-aktor-javier-bardem-netanyahunun-insanliga-karsi-suclardan-yargilanmasi-cagrisinda-bulundu/4166576",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-21T23:49+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Milli füze SUNGUR'a Avrupa yolu göründü",
-   "ozet": "Türk savunma sanayisinin lider füze, roket ve mühimmat üreticisi ROKETSAN, ihracat başarılarına Slovakya ile yeni bir halka eklemeye hazırlanıyor.",
-   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/milli-fuze-sungura-avrupa-yolu-gorundu-/4166570",
-   "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-21T23:47+03:00",
    "sektor": false
   },
   {
@@ -316,30 +1216,12 @@
    "sektor": false
   },
   {
-   "baslik": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 21 Aralık 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
-   "ozet": "Milyonların hayalini süsleyen Çılgın Sayısal Loto çekilişi tamamlandı. Büyük ikramiye miktarının katlanarak büyüdüğü çekilişte şanslı rakamlar belli oldu. Biletinizi sorgulamak ve kazanan numaraları görmek için Milli Piyango İdaresi (MPİ) ü",
-   "url": "https://www.ntv.com.tr/turkiye/galeri-sayisal-loto-sonuclari-aciklandi-dev-ikramiye-sahibini-buldu-mu-mpi-cilgin-sayisal-loto-sorgulama-1756621",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-21T23:32+03:00",
-   "sektor": false
-  },
-  {
    "baslik": "Husiler: Suudi Arabistan'ın Yemen'e yönelik saldırılarında 28 sivil hayatını kaybetti",
    "ozet": "Yemen'deki İran destekli Husiler, Suudi Arabistan'ın son 48 saatte düzenlediği saldırılarda 28 sivilin hayatını kaybettiğini, 72 kişinin yaralandığını duyurdu.",
    "url": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-yemene-yonelik-saldirilarinda-28-sivil-hayatini-kaybetti/4166546",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-21T23:23+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "AK Parti Genel Başkan Yardımcısı Terzioğlu, şehit aileleri ve gazilerle bir araya geldi",
-   "ozet": "AK Parti Genel Başkan Yardımcısı ve Sosyal Politikalar Başkanı Hülya Terzioğlu, Türkiye Harp Malulü Gaziler, Şehit Dul ve Yetimleri Derneğini ziyaret ederek, şehit aileleri ve gazilerle bir araya geldi.",
-   "url": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-terzioglu-sehit-aileleri-ve-gazilerle-bir-araya-geldi/4166519",
-   "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-21T23:08+03:00",
    "sektor": false
   },
   {
@@ -356,7 +1238,7 @@
    "ozet": "Rusya Devlet Başkanı Vladimir Putin, Arktik bölgesinde yaklaşık 2 trilyon metreküp doğal gaz rezervine sahip Harasavey sahasını devreye aldı.",
    "url": "https://www.aa.com.tr/tr/dunya/rusya-arktikte-2-trilyon-metrekup-rezervli-gaz-sahasini-devreye-aldi/4166516",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-21T23:04+03:00",
    "sektor": false
   },
@@ -365,17 +1247,8 @@
    "ozet": "Büyükusta (GM) ünvanlı Yağız Kaan Erdoğmuş, Azerbaycan'da düzenlenen Vugar Gashimov Anma Satranç Turnuvası'nda yıldırım kategorisinde birinci, genel sıralamada ikinci oldu.",
    "url": "https://www.aa.com.tr/tr/spor/milli-satrancci-yagiz-kaan-erdogmus-azerbaycanda-yildirim-kategorisinde-birinci-oldu/4166513",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "spor",
    "zaman": "2026-12-21T23:03+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "\"İmamoğlu çıkar amaçlı suç örgütü\" davasında mütalaa hazırlandı",
-   "ozet": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin 37'si tutuklu 436 sanığın yargılandığı davada, Cumhuriyet savcısı esas hakkındaki mütalaasını dava dosyasına sundu.",
-   "url": "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-mutalaa-hazirlandi/4166511",
-   "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-21T23:02+03:00",
    "sektor": false
   },
   {
@@ -383,17 +1256,8 @@
    "ozet": "Bangladeş'te banka hesaplarından izinsiz para çekildiğine ilişkin iddialar ve siber saldırı tehditlerinin ardından çok sayıda banka, siber güvenlik endişeleri nedeniyle dijital bankacılık hizmetlerine kısıtlama getirdi.",
    "url": "https://www.aa.com.tr/tr/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi/4166504",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-21T22:48+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Yabancı sevgilisinin 1,5 yıldır gümrükte takılıp kaldığını sanıyor, 2 milyon lira gönderdi",
-   "ozet": "58 yaşındaki bir adam yabancı sevgilisinin 1,5 yıldır gümrükte takılı kaldığını sanıyor. Eşref amca sevgilisini kurtarmak için televizyon programlarına çıktı.",
-   "url": "https://www.ntv.com.tr/turkiye/yabanci-sevgilisinin-15-yildir-gumrukte-takilip-kaldigini-saniyor-2-milyon-lira-gonderdi-1756614",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-21T22:47+03:00",
    "sektor": false
   },
   {
@@ -401,17 +1265,8 @@
    "ozet": "ABD Dışişleri Bakanlığı, İran destekli Husilerin olası silahlı saldırıları ve Tahran yönetiminin bölgedeki ABD'li yetkilileri hedef alma girişimleri nedeniyle Birleşik Arap Emirlikleri'ne (BAE) yönelik seyahat uyarısını güncelledi.",
    "url": "https://www.aa.com.tr/tr/dunya/abd-baeye-yonelik-seyahat-uyarisini-guncelledi/4166503",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-21T22:47+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "\"Hakemler dosyası\" soruşturmasında 2 zanlı tutuklandı",
-   "ozet": "İstanbul merkezli 4 ilde \"hakemler dosyası\" olarak bilinen soruşturma kapsamında gözaltına alınan 6 şüpheliden 2'si tutuklandı.",
-   "url": "https://www.aa.com.tr/tr/gundem/hakemler-dosyasi-sorusturmasinda-2-zanli-tutuklandi-/4166502",
-   "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-21T22:46+03:00",
    "sektor": false
   },
   {
@@ -419,7 +1274,7 @@
    "ozet": "Kocaelispor'a sahasında 1-0 yenilen bordo-mavililer, bu sezonki resmi maçlarda ilk kez art arda 3 yenilgi yaşadı .",
    "url": "https://www.aa.com.tr/tr/spor/trabzonsporda-puan-kayiplari-surdu/4166501",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "spor",
    "zaman": "2026-12-21T22:44+03:00",
    "sektor": false
   },
@@ -428,17 +1283,8 @@
    "ozet": "Trendyol Süper Lig'in 16. haftası bugün oynanan tek maçla tamamlandı.",
    "url": "https://www.aa.com.tr/tr/spor/trendyol-super-ligde-gorunum/4166497",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "spor",
    "zaman": "2026-12-21T22:31+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "İBB davası: Esas hakkındaki 1.234 sayfalık mütalaa mahkemeye sunuldu",
-   "ozet": "İstanbul Büyükşehir Belediyesi'nde (İBB) yolsuzluk iddiasıyla açılan ve Ekrem İmamoğlu dahil 400'ü aşkın sanığın yargılandığı davada savcılık, esas hakkındaki mütalaasını mahkemeye sundu.",
-   "url": "https://www.bbc.com/turkce/articles/c6kggwqnevdko?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Türkçe",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T22:25+03:00",
    "sektor": false
   },
   {
@@ -448,15 +1294,6 @@
    "kaynak": "Cointelegraph TR",
    "kategori": "kripto",
    "zaman": "2026-12-21T22:25+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "İran: Hürmüz Boğazı’nda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
-   "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı’nın doğusunda ve batısında iki petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
-   "url": "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi/4166485",
-   "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-21T22:19+03:00",
    "sektor": false
   },
   {
@@ -473,26 +1310,8 @@
    "ozet": "Mete Düren, \"UEFA, soruşturma kapsamında 11 Ocak 2027 tarihinde bir duruşma yapılmasını öngörmektedir. Disiplin kurulu kararının bu duruşmanın ardından açıklanması beklenmektedir.\" dedi.",
    "url": "https://www.aa.com.tr/tr/spor/besiktas-basin-sozcusu-mete-durenden-hapoel-beer-sheva-macina-iliskin-aciklama/4166464",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "spor",
    "zaman": "2026-12-21T21:47+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Ketaib Hizbullah: Irak Başbakanı Zeydi ile arabuluculuk sürecine gerek kalmadı",
-   "ozet": "Irak’ta İran destekli silahlı Şii gruplardan Ketaib Hizbullah’ın Güvenlik Sorumlusu Ebu Mücahid el-Assaf, Başbakan Ali ez-Zeydi ile yürütülen arabuluculuk girişimine artık gerek kalmadığını savundu.",
-   "url": "https://www.aa.com.tr/tr/dunya/ketaib-hizbullah-irak-basbakani-zeydi-ile-arabuluculuk-surecine-gerek-kalmadi/4166450",
-   "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-21T21:18+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Haldun Dormen, vefatının birinci yılında son rejisiyle anılacak",
-   "ozet": "Türk tiyatrosunun önemli isimlerinden Haldun Dormen, vefatının birinci yılında son kez yönetmen koltuğuna oturduğu \"Hisseli Harikalar Kumpanyası\" müzikaliyle anılacak.",
-   "url": "https://www.aa.com.tr/tr/kultur/haldun-dormen-vefatinin-birinci-yilinda-son-rejisiyle-anilacak/4166449",
-   "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-21T21:15+03:00",
    "sektor": false
   },
   {
@@ -500,7 +1319,7 @@
    "ozet": "Trendyol Süper Lig'in 16. haftasında Kocaelispor, deplasmanda Trabzonspor'u 1-0 yendi.",
    "url": "https://www.aa.com.tr/tr/spor/kocaelispor-deplasmanda-trabzonsporu-yendi/4166433",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "spor",
    "zaman": "2026-12-21T20:54+03:00",
    "sektor": false
   },
@@ -514,48 +1333,12 @@
    "sektor": false
   },
   {
-   "baslik": "Yemen'de Husilerin kuşatması altındaki Taiz'e düzenlediği saldırılarda biri çocuk 3 kişi öldü",
-   "ozet": "Yemen'de İran destekli Husilerin kuşatma altında tuttukları Taiz kentinde topçu ateşi ve keskin nişancı saldırılarında biri çocuk 3 sivil hayatını kaybetti, çok sayıda kişi yaralandı.",
-   "url": "https://www.aa.com.tr/tr/dunya/yemende-husilerin-kusatmasi-altindaki-taize-duzenledigi-saldirilarda-biri-cocuk-3-kisi-oldu/4166430",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T20:49+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Bakan Fidan, 17. Büyükelçiler Konferansı çerçevesinde bölgesel ve tematik oturumlara katıldı",
-   "ozet": "Dışişleri Bakanı Hakan Fidan, Antalya'da düzenlenen 17. Büyükelçiler Konferansı'nın 3. gününde bölgesel ve tematik oturumlara iştirak etti.",
-   "url": "https://www.aa.com.tr/tr/gundem/bakan-fidan-17-buyukelciler-konferansi-cercevesinde-bolgesel-ve-tematik-oturumlara-katildi/4166428",
-   "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-21T20:46+03:00",
-   "sektor": false
-  },
-  {
    "baslik": "IMF, dijital finansın düşük gelirli ülkelerde finansal hizmetlere erişimi artırdığına işaret etti",
    "ozet": "IMF'den yapılan açıklamada, Finansal Erişim Anketi'nin sonuçları ile 2026 yılına ait \"Finansal Erişim ve Kullanımın Dönüştürülmesi: Dijital Finans ve Fintek Kredilerinin Yükselişi\" başlıklı yıllık raporun yayımlandığı belirtildi.",
    "url": "https://www.aa.com.tr/tr/ekonomi/imf-dijital-finansin-dusuk-gelirli-ulkelerde-finansal-hizmetlere-erisimi-artirdigina-isaret-etti/4166427",
    "kaynak": "AA",
    "kategori": "ekonomi",
    "zaman": "2026-12-21T20:44+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "On Numara sonuçları sorgulama 2026: Büyük ikramiye çıktı mı? 21 Aralık 2026 MPİ On Numara bilet sorgulama ekranı ve kazanan numaralar",
-   "ozet": "Şans oyunları tutkunlarının heyecanla beklediği On Numara çekiliş sonuçları belli oldu. Kazandıran şanslı numaralar ve ikramiye dağılımı açıklanırken, Milli Piyango İdaresi (MPİ) bilet sorgulama ekranı üzerinden hızlıca sonuçları öğrenebili",
-   "url": "https://www.ntv.com.tr/turkiye/galeri-on-numara-sonuclari-sorgulama-2026-buyuk-ikramiye-cikti-mi-mpi-on-numara-bilet-sorgulama-ekrani-1756612",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-21T20:43+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "DEM Parti heyeti, Meclis Başkanı Kurtulmuş ve AK Parti Grubu ile görüştü",
-   "ozet": "TBMM Başkanı Numan Kurtulmuş, DEM Parti İmralı Heyeti Üyeleri Pervin Buldan ve Mithat Sancar ile görüştü.",
-   "url": "https://www.ntv.com.tr/turkiye/imrali-heyeti-uyeleri-meclis-baskani-kurtulmus-ile-gorustu-1756605",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-21T20:39+03:00",
    "sektor": false
   },
   {
@@ -586,30 +1369,12 @@
    "sektor": false
   },
   {
-   "baslik": "BM: Sudan'da ocak-ekim döneminde 2 bin 230'dan fazla sivil öldürüldü",
-   "ozet": "BM, Sudan'da devam eden çatışmalarda insansız hava araçlarıyla (İHA) düzenlenen saldırıların siviller için ciddi tehdit oluşturduğunu ve Ocak-Ekim 2026 döneminde ülke genelinde 2 bin 230'dan fazla sivilin hayatını kaybettiğini açıkladı.",
-   "url": "https://www.aa.com.tr/tr/dunya/bm-sudanda-ocak-ekim-doneminde-2-bin-230dan-fazla-sivil-olduruldu/4166407",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T20:17+03:00",
-   "sektor": false
-  },
-  {
    "baslik": "TFF Yönetim Kurulu yarın olağanüstü gündem maddesiyle toplanacak",
    "ozet": "Türkiye Futbol Federasyonu (TFF) Yönetim Kurulu, yarın saat 11.00'de olağanüstü gündem maddesiyle toplanacak.",
    "url": "https://www.aa.com.tr/tr/spor/tff-yonetim-kurulu-yarin-olaganustu-gundem-maddesiyle-toplanacak/4166401",
    "kaynak": "AA",
    "kategori": "spor",
    "zaman": "2026-12-21T20:11+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Cumhurbaşkanı Erdoğan: Made in Europe düzenlemesi siyasidir",
-   "ozet": "Cumhurbaşkanı Erdoğan, Avrupa Birliği'nin 'Made in Europe' düzenlemesine tepki gösterdi. Erdoğan, \"Haklarımızı ve sanayimizi korumak için tereddüt etmeyiz, kendimize yeni rota çizeriz\" dedi.",
-   "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kabine-toplantisi-sonrasi-aciklamalarda-bulunuyor-1756603",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-21T20:09+03:00",
    "sektor": false
   },
   {
@@ -622,777 +1387,12 @@
    "sektor": false
   },
   {
-   "baslik": "Irak basını: Basra'da bir araca düzenlenen saldırıda 4 kişi öldü",
-   "ozet": "Irak Başbakanı Askeri Ofisi’ne bağlı Güvenlik Medya Kurumu Başkanı Maan, Kerbela’dan Basra’ya giden aracın alev aldığı ve içinde 4 cesedin bulunduğunu söyledi.",
-   "url": "https://www.aa.com.tr/tr/dunya/irak-basini-basrada-bir-araca-duzenlenen-saldirida-4-kisi-oldu/4166398",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T20:06+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Van'da iki günde iki deprem: Hangi faydan kaynaklandı, risk ne düzeyde?",
-   "ozet": "AFAD, Van'ın Muradiye ilçesinde 5,4 büyüklüğünde bir deprem daha meydana geldiğini açıkladı. İki günde 5 büyüklüğünün üzerinde iki depremin yaşandığı depremlerle ilgili uzmanlar neler söylüyor?",
-   "url": "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Türkçe",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T20:00+03:00",
-   "sektor": false
-  },
-  {
    "baslik": "FIBA'nın 2027 Hall of Fame listesi belli oldu",
    "ozet": "Listede Sırbistan'dan Zeljko Obradovic'in yanı sıra ABD'li Carmelo Anthony ve Sheryl Swoopes, Arjantinli Manu Ginobili, Avustralyalı Lauren Jackson, Malili Hamchetou Maiga-Ba, Fransız Tony Parker ve Belçikalı Ann Wauters yer aldı",
    "url": "https://www.aa.com.tr/tr/spor/fibanin-2027-hall-of-fame-listesi-belli-oldu/4166382",
    "kaynak": "AA",
    "kategori": "spor",
    "zaman": "2026-12-21T19:53+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Ateşkesi ihlal eden İsrail'in Gazze'deki saldırılarında bugün ölenlerin sayısı 11'e yükseldi",
-   "ozet": "İsrail ordusunun bugün Gazze Şeridi'nin orta ve güney kesimlerinde düzenlediği saldırılarda hayatını kaybedenlerin sayısı 11'e yükseldi.",
-   "url": "https://www.aa.com.tr/tr/dunya/ateskesi-ihlal-eden-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi/4166312",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T19:38+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Diyarbakır ve Şırnak'ta aynı gece iki kadın öldürüldü",
-   "ozet": "Diyarbakır'ın Kayapınar ve Şırnak'ın İdil ilçelerinde 18 Aralık gecesi meydana gelen iki ayrı olayda, 19 yaşındaki İrem Beyaz ve 24 yaşındaki Bahar Şimşek öldürüldü.",
-   "url": "https://www.bbc.com/turkce/articles/cqkggjxe8z3wo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Türkçe",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T19:37+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Erdoğan: Türkiye'yi dışlayan bir yaklaşımı kabul etmeyiz",
-   "ozet": "Cumhurbaşkanı Erdoğan,Kabine Toplantısı'nın ardından yaptığı açıklamada Avrupa'nın ekonomik güvenlik politikalarında Türkiye'yi dışlamasını kabul etmeyeceklerini söyledi. Erdoğan, gündemdeki tasarının mevcut haliyle yasalaşması durumunda Tü",
-   "url": "https://www.bloomberght.com/erdogan-turkiye-yi-dislayan-bir-yaklasimi-kabul-etmeyiz-3798423",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T18:59+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Bu köyde güneş 13.00'da doğuyor, yalnızca üç saat görebiliyorlar",
-   "ozet": "Karaman'da Daran köyünde vatandaşlar kış aylarında güneşi yaklaşık 3 saat görebiliyor. Köy sakinleri güneşin bazen 12.30, bazen de 13.00'de doğduğunu belirtiyor.",
-   "url": "https://www.ntv.com.tr/turkiye/galeri-bu-koyde-gunes-1300da-doguyor-yalnizca-uc-saat-gorebiliyorlar-1756608",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-21T18:54+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Tekirdağ'da karton fabrikasındaki patlamada biri ağır 12 kişi yaralandı",
-   "ozet": "Tekirdağ'ın Ergene ilçesindeki bir karton fabrikasında meydana gelen patlamada biri ağır 12 işçi yaralandı. Tekirdağ Valiliği, BBC Türkçe'ye yaptığı açıklamada, İl Sağlık Müdürlüğü'nden alınan son bilgilere göre patlamada yaralananların say",
-   "url": "https://www.bbc.com/turkce/articles/cx244p20dnn5o?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Türkçe",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T18:50+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Filistin: İsrail'in vergi gelirlerini alıkoyduğu Filistin yönetiminin kamu borcu 17 milyar dolara ulaştı",
-   "ozet": "Filistin Maliye Bakanı, gelecek aydan itibaren memur maaşlarının ödenmesinin, İsrail'in son 20 aydır el koyduğu vergi fonlarının serbest bırakılmasına bağlı olduğunu söyledi.",
-   "url": "https://www.aa.com.tr/tr/dunya/filistin-israilin-vergi-gelirlerini-alikoydugu-filistin-yonetiminin-kamu-borcu-17-milyar-dolara-ulasti/4166251",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T18:48+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Grönland Başbakanı Nielsen, ABD ile olası gerginlikte \"kaçırılma\" ihtimaline karşı önlemler alındığını söyledi",
-   "ozet": "Grönland Başbakanı Jens Frederik Nielsen, ABD ile yaşanan gerilimden dolayı \"kendisinin kaçırılarak Ada dışına çıkartılması\" ihtimalini değerlendirdiklerini ve hükümetin buna karşı önlemler aldığını açıkladı.",
-   "url": "https://www.aa.com.tr/tr/dunya/gronland-basbakani-nielsen-abd-ile-olasi-gerginlikte-kacirilma-ihtimaline-karsi-onlemler-alindigini-soyledi/4166248",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T18:45+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Volkswagen'de Ocak ayı için grev ihtimali güçlendi",
-   "ozet": "Almanya'nın en büyük sendikası IG Metall, Volkswagen'de ücret kesintileri ve olası fabrika kapanışları nedeniyle süren anlaşmazlıkta Ocak ayından itibaren uyarı grevlerine gidilmesini tavsiye etti.",
-   "url": "https://www.bloomberght.com/volkswagen-de-ocak-ayi-icin-grev-ihtimali-guclendi-3798422",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T18:43+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "BM’den \"Güney Sudan’ın 3 bölgesinde Mart 2027’ye kadar kıtlık beklendiği\" uyarısı",
-   "ozet": "Birleşmiş Milletler Gıda ve Tarım Örgütü (FAO), BM Çocuklara Yardım Fonu (UNICEF) ve Dünya Gıda Programı (WFP), Güney Sudan'ın Jonglei eyaletindeki 3 bölgede Mart 2027'ye kadar kıtlık yaşanmasının beklendiği uyarısında bulundu.",
-   "url": "https://www.aa.com.tr/tr/dunya/bm-den-guney-sudan-in-3-bolgesinde-mart-2027-ye-kadar-kitlik-beklendigi-uyarisi/4166242",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T18:38+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Beyrut Limanı patlaması iddianamesi hazırlandı, eski Cumhurbaşkanı Avn'ın dosyası Meclis'e sevk edilecek",
-   "ozet": "Lübnan Başbakanı Nevvaf Selam, \"Adalet pahasına hiçbir uzlaşma olmayacak, makamı ne olursa olsun hiçbir sorumluya arka çıkılmayacak ve hiç kimse hesap vermekten korunmayacak.\" dedi.",
-   "url": "https://www.aa.com.tr/tr/dunya/beyrut-limani-patlamasi-iddianamesi-hazirlandi-eski-cumhurbaskani-avnin-dosyasi-meclise-sevk-edilecek/4166240",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T18:35+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 21 Aralık 2026",
-   "ozet": "Son dakika Van deprem haberleri.. Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van Kandilli ve AFAD son depremler.. 21 Aralık 2026 Van deprem son dakika haberleri haberin detayında... Artçı deprem mi oldu Van'da? Van son deprem",
-   "url": "https://www.ntv.com.tr/turkiye/son-dakika-vanda-deprem-mi-oldu-az-once-deprem-vanda-nerede-oldu-van-deprem-kandilli-ve-afad-son-depremler-listesi-21-aralik-2026-1756607",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-21T18:30+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Piyasalarda günün özeti: 21 Aralık 2026 BIST 100'de değişimler ve döviz fiyatları",
-   "ozet": "Borsa İstanbul günü (21 Aralık 2026 Pazartesi) yükselişle tamamladı. BIST 100 endeksi, yüzde 0.80 değer kazanarak 11.098.00 puanla günü kapattı. Dolar 51.44 TL'yi gördü. Kapalı Çarşı'da gram altın ise düne göre yüzde -0,68 düşüşle 5.989,00 ",
-   "url": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-21-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798421",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T18:30+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Trump: Demokratlar İran'a umut verdi",
-   "ozet": "ABD Başkanı Donald Trump, 2027 Ulusal Savunma Yetkilendirme Yasası'nı (NDAA) engelleyen Demokratların İran'a umut verdiğini savundu. Trump, bu tutumun ABD için zaman ve can kaybına yol açacağını ileri sürdü.",
-   "url": "https://www.bloomberght.com/trump-demokratlar-iran-a-umut-verdi-3798420",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T18:29+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,80 değer kazanarak 11.098,00 puandan tamamladı.",
-   "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4166237",
-   "kaynak": "AA",
-   "kategori": "finans",
-   "zaman": "2026-12-21T18:26+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Yunanistan'daki İsrail bağlantılı dinleme skandalında mahkemeye yeni belgeler sunuldu",
-   "ozet": "Duruşmada, İsrailli sanık Dilian'ın casus yazılımın Yunan istihbaratı tarafından kullanıldığına dair sunduğu kanıtlar dava dosyasına girdi",
-   "url": "https://www.aa.com.tr/tr/dunya/yunanistandaki-israil-baglantili-dinleme-skandalinda-mahkemeye-yeni-belgeler-sunuldu/4166235",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T18:25+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "The Economist açıkladı. 2026 yılının en iyi ekonomileri hangileri?",
-   "ozet": "Çoğu gelişmiş 38 ülkenin verilerini beş temel göstergede karşılaştıran The Economist’e göre 2026’nın en iyi performans gösteren ekonomisi Slovenya oldu.",
-   "url": "https://www.ntv.com.tr/dunya/galeri-the-economist-acikladi-2026-yilinin-en-iyi-ekonomileri-hangileri-1756586",
-   "kaynak": "NTV",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T18:21+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Trump Demokratların 2027 Ulusal Savunma Yetkilendirme Yasası'nı engelleyerek İran'a \"umut verdiğini\" savundu",
-   "ozet": "ABD Başkanı Donald Trump, 2027 Ulusal Savunma Yetkilendirme Yasası'nın (NDAA) geçmesini engelleyen Demokratların İran'a bir \"umut belgesi\" sunduğunu öne sürdü.",
-   "url": "https://www.aa.com.tr/tr/dunya/trump-demokratlarin-2027-ulusal-savunma-yetkilendirme-yasasini-engelleyerek-irana-umut-verdigini-savundu/4166233",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T18:21+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "7 faili meçhul dosyası yeniden açıldı, 27 şüpheli hakkında işlem yapıldı",
-   "ozet": "Adalet Bakanı Gürlek, faili meçhul cinayetlere ilişkin 7 ayrı soruşturma dosyasının yeniden ele alındığını ve 27 kişi hakkında işlem yapıldığını açıkladı.",
-   "url": "https://www.ntv.com.tr/turkiye/7-faili-mechul-dosyasi-yeniden-acildi-27-supheli-hakiinda-islem-yapildi-1756601",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-21T18:19+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Van'da 5,4 büyüklüğünde deprem",
-   "ozet": "Van'ın Muradiye ilçesinde saat 15.40'ta 5,4 büyüklüğünde deprem meydana geldi. Muradiye'de 20 Aralık'ta da 5,7'lik deprem olmuştu.",
-   "url": "https://www.ntv.com.tr/turkiye/vanda-54-buyuklugunde-deprem-1756592",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-21T18:17+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Volkswagen'de ocak ayında grev yolu açıldı",
-   "ozet": "Almanya'nın en büyük sendikası IG Metall, Alman otomotiv üreticisi Volkswagen'de ücret kesintileri ve olası fabrika kapanmaları nedeniyle süren anlaşmazlıkta ocak ayından itibaren uyarı grevlerine gidilmesinin önünü açtı.",
-   "url": "https://www.aa.com.tr/tr/ekonomi/volkswagende-ocak-ayinda-grev-yolu-acildi/4166215",
-   "kaynak": "AA",
-   "kategori": "ekonomi",
-   "zaman": "2026-12-21T17:58+03:00",
-   "sektor": true
-  },
-  {
-   "baslik": "Trabzonspor ile Yeniköy Motors arasında sponsorluk anlaşması imzalandı",
-   "ozet": "Trabzonspor Kulübü Başkanı Ertuğrul Doğan, \" Nevzat Kaya'ya ve tüm Yeniköy Motors ailesine yönetim kurulum ve camiamız adına teşekkür ediyorum. Anlaşmanın her iki taraf için de hayırlı olmasını diliyorum.\" dedi.",
-   "url": "https://www.aa.com.tr/tr/spor/trabzonspor-ile-yenikoy-motors-arasinda-sponsorluk-anlasmasi-imzalandi/4166213",
-   "kaynak": "AA",
-   "kategori": "spor",
-   "zaman": "2026-12-21T17:56+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Suriye Ulusal Kayıplar Kurumu: Suriye'de toplu mezar şüphesi bulunan Mezze Havalimanı'nda deliller korunacak",
-   "ozet": "Suriye Ulusal Kayıplar Kurumu İletişim Müdürü Muhammed Rehhal, Mezze Askeri Havalimanı'nın sivil havaalanına dönüştürülmesi için yürütülen çalışmalarda önceliklerinin delilleri korumak olduğunu söyledi.",
-   "url": "https://www.aa.com.tr/tr/dunya/suriye-ulusal-kayiplar-kurumu-suriyede-toplu-mezar-suphesi-bulunan-mezze-havalimaninda-deliller-korunacak/4166204",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T17:44+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Toplam sanayi üretici fiyat endeksi kasımda aylık yüzde 0,7, yıllık yüzde 29,03 arttı",
-   "ozet": "Toplam sanayi üretici fiyat endeksi, kasımda aylık bazda yüzde 0,7, yıllık yüzde 29,03 artış kaydetti.",
-   "url": "https://www.aa.com.tr/tr/ekonomi/toplam-sanayi-uretici-fiyat-endeksi-kasimda-aylik-yuzde-0-7-yillik-yuzde-29-03-artti/4166196",
-   "kaynak": "AA",
-   "kategori": "ekonomi",
-   "zaman": "2026-12-21T17:40+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Hazine'nin borç stoku 16 trilyon 651 milyar lira oldu",
-   "ozet": "Hazine ve Maliye Bakanlığı verilerine göre borç stoku Kasım ayında yaklaşık 210 milyar lira arttı.",
-   "url": "https://www.bloomberght.com/hazine-nin-borc-stoku-16-trilyon-651-milyar-lira-oldu-3798415",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T17:36+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Almanya'da Deutsche Telekom'dan yapay zeka gigafabrikası kurma planı",
-   "ozet": "Alman telekomünikasyon şirketi Deutsche Telekom'un, Bavyera eyalet yönetimi ile kurduğu stratejik ortaklık kapsamında Schweinfurt kentinde büyük ölçekli bir yapay zeka bilgi işlem merkezi kurmayı planladığı belirtildi.",
-   "url": "https://www.aa.com.tr/tr/dunya/almanyada-deutsche-telekomdan-yapay-zeka-gigafabrikasi-kurma-plani/4166192",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T17:33+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Team Türkiye Olimpik Sporcular Zirvesi Antalya'da başladı",
-   "ozet": "Gençlik ve Spor Bakanlığının işbirliğiyle Türkiye Milli Olimpiyat Komitesi (TMOK) tarafından sporcuların gelecek oyunlara hazırlık sürecine katkı sağlamayı hedefleyen Team Türkiye Olimpik Sporcular Zirvesi Antalya'da başladı.",
-   "url": "https://www.aa.com.tr/tr/spor/team-turkiye-olimpik-sporcular-zirvesi-antalyada-basladi/4166164",
-   "kaynak": "AA",
-   "kategori": "spor",
-   "zaman": "2026-12-21T17:21+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "ABD Kongresi'nin onayladığı Doğu Akdeniz Yasası'nda Türkiye'ye yer verilmedi",
-   "ozet": "ABD Kongresi, Washington'un Doğu Akdeniz'de enerji ve savunma alanındaki işbirliğini güçlendirmesini öngören Doğu Akdeniz Geçidi Yasası'nı onayladı. Başkan Trump'ın onaylayacağı ya da veto edeceği yasada Türkiye'ye yer verilmedi. Peki yasa ",
-   "url": "https://www.bbc.com/turkce/articles/ckzddp70m5vgo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Türkçe",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T17:21+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "İzlanda'da anne ve yavru kutup ayısı, dev operasyonla vurularak öldürüldü",
-   "ozet": "İzlanda'ya buz kütleleri üzerinde ulaşmış olabileceği düşünülen ve anne ile yavrusu oldukları değerlendirilen iki kutup ayısı, 100 kişilik büyük bir operasyonla vurularak öldürüldü.",
-   "url": "https://www.ntv.com.tr/dunya/izlandada-anne-ve-yavru-kutup-ayisi-dev-operasyonla-vurularak-olduruldu-1756599",
-   "kaynak": "NTV",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T17:18+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "60 saniyede ekonomide bugün (21 Aralık 2026)",
-   "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank’ın katkılarıyla…",
-   "url": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-21-aralik-2026/4166159",
-   "kaynak": "AA",
-   "kategori": "ekonomi",
-   "zaman": "2026-12-21T17:16+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "OpenAI'den seçkin müşterilerine piyasaya çıkmamış modeline erişim imkânı",
-   "ozet": "OpenAI, henüz piyasaya sürülmemiş güçlü yapay zeka modellerini kullanması için bir grup seçkin şirket ve araştırma kuruluşuna izin verecek.",
-   "url": "https://www.bloomberght.com/openai-den-seckin-musterilerine-piyasaya-cikmamis-modeline-erisim-imkani-3798412",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T17:10+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Strategy, Bitcoin almaktan vazgeçmiyor",
-   "ozet": "Kuantum tehdidi Strategy'nin Bitcoin almasına engel olmadı.",
-   "url": "https://www.bloomberght.com/strategy-bitcoin-almaktan-vazgecmiyor-3798410",
-   "kaynak": "Bloomberg HT",
-   "kategori": "kripto",
-   "zaman": "2026-12-21T16:57+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Avrupa kraliyet ailelerinin bu yılki noel kartlarında hangi fotoğraflar kullanıldı?",
-   "ozet": "Bu yılki kraliyet Noel kartları arasında arkadaşlık bileklikleri, evcil hayvanlar ve İskandinav kara polisiyelerini andıran görüntüler var.",
-   "url": "https://www.bbc.com/turkce/articles/cmewwlppelvzo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Türkçe",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T16:55+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "İstanbul'da nostaljik kırmızı otobüs dönemi",
-   "ozet": "İstanbul Büyükşehir Belediyesi'nin yeni aldığı 20 otobüs ile 35 metrobüs hizmete alındı. Yeni otobüslerin rengi yapılan anketle belirlenmişti.",
-   "url": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-nostaljik-kirmizi-otobus-donemi-1756600",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-21T16:50+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "UEA Başkanı Birol: Türkiye yenilenebilir enerjide muazzam başarı elde etti",
-   "ozet": "Uluslararası Enerji Ajansı Başkanı (UEA) Fatih Birol, Bloomberg HT'ye 2027'de dünya enerji haritasının netleşeceğini, ülkelerin yeni stratejiler hayata geçirdiğini ve 2027'de önemli kırılmalar olacağını söyledi.",
-   "url": "https://www.bloomberght.com/uea-baskani-birol-2027-de-enerjide-yol-haritasi-netlesecek-3798406",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T16:47+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Van'da 5,4 büyüklüğünde deprem: Lokantadakiler panikle dışarı koştu",
-   "ozet": "Van’ın Muradiye ilçesinde saat 15.40’ta 5,4 büyüklüğünde deprem meydana geldi. Deprem sırasında lokantada yemek yiyen vatandaşlar panikle dışarı çıktı.",
-   "url": "https://www.ntv.com.tr/turkiye/video-van-bu-kez-54-buyuklugundeki-depremle-sallandi-1756596",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-21T16:44+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "İsraillilerin saldırısında eşinin kafatası kırılan Filistinli kadın dehşet gecesini anlattı",
-   "ozet": "Filistinli Kefah en-Neccar, işgal altındaki Batı Şeria'nın Nablus kentinin güneyindeki Burin beldesinde Filistin topraklarını gasbeden İsraillilerin, evlerine düzenlediği saldırıda ailesiyle yaşadığı dehşet dolu geceyi anlattı.",
-   "url": "https://www.aa.com.tr/tr/dunya/israillilerin-saldirisinda-esinin-kafatasi-kirilan-filistinli-kadin-dehset-gecesini-anlatti/4166115",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T16:42+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Irak Başbakanı: Kalkınma Yolu Projesi’nin yakın zamanda uygulanmaya başlanması hedefleniyor",
-   "ozet": "Irak Başbakanı Ali ez-Zeydi, Kalkınma Yolu Projesi'nin uygulanmasına yakında başlanacağını söyledi.",
-   "url": "https://www.aa.com.tr/tr/dunya/irak-basbakani-kalkinma-yolu-projesi-nin-yakin-zamanda-uygulanmaya-baslanmasi-hedefleniyor/4166108",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T16:38+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "ABD'nin BM Daimi Temsilcisi Waltz, İran'ı \"bölgeyi onlarca yıldır etkisi altına alan kansere\" benzetti",
-   "ozet": "ABD'nin Birleşmiş Milletler (BM) Daimi Temsilcisi Mike Waltz, İran'ı \"bölgeyi onlarca yıldır etkisi altına alan kanser\" olarak nitelendirdi.",
-   "url": "https://www.aa.com.tr/tr/dunya/abdnin-bm-daimi-temsilcisi-waltz-irani-bolgeyi-onlarca-yildir-etkisi-altina-alan-kansere-benzetti/4166105",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T16:37+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Çin'den ABD'ye 'silikon perdesi' uyarısı",
-   "ozet": "Pekin yönetimi ABD'nin yarı iletkenler özelinde getireceği ihracat kısıtlamalarına sert çıkarken yapay zeka teknolojilerini bir üst seviyeye taşımak isteyen gelişmekte olan ekonomilere göz kırptı.",
-   "url": "https://www.bloomberght.com/cinden-abdye-silikon-perdesi-uyarisi-3798401",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T16:37+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Rosatom: Ukrayna, Zaporijya NGS ve çevresine binden fazla saldırı düzenledi",
-   "ozet": "Rusya Devlet Nükleer Enerji Kuruluşu Rosatom Genel Müdürü Aleksey Likhachev, Ukrayna ordusunun son 8 ayda Zaporijya Nükleer Güç Santrali (NGS) ve çevresine binden fazla saldırı düzenlediğini bildirdi.",
-   "url": "https://www.aa.com.tr/tr/ekonomi/rosatom-ukrayna-zaporijya-ngs-ve-cevresine-binden-fazla-saldiri-duzenledi/4166098",
-   "kaynak": "AA",
-   "kategori": "ekonomi",
-   "zaman": "2026-12-21T16:34+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Strategy, hisse satışları 630 milyon dolar getirirken Bitcoin alımını 1.500 BTC’ye üçe katladı",
-   "ozet": "Strategy, önceki iki haftanın her birinde 500 Bitcoin satın aldıktan sonra alımlarını 1.500 BTC’ye yükseltti ve imtiyazlı hisse geri alımlarına 328,3 milyon dolar harcadı.",
-   "url": "https://cointelegraph-tr.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "kaynak": "Cointelegraph TR",
-   "kategori": "kripto",
-   "zaman": "2026-12-21T16:28+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Chalamet'ten yapay zekaya karşı güvenlik çağrısı",
-   "ozet": "Oyuncu Timothée Chalamet, \"Saturday Night Live\" programının yıl sonu bölümünün kapanışında, yapay zekâya sınır ve güvenlik önlemleri getirilmesi çağrısında bulundu.",
-   "url": "https://www.bloomberght.com/chalamet-ten-yapay-zekaya-karsi-guvenlik-cagrisi-3798396",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T16:27+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Kuzey Marmara Otoyolu'nda zincirleme kaza: Yaralılar var",
-   "ozet": "İstanbul'un Eyüpsultan ilçesi Kuzey Marmara Otoyolu Fenertepe mevkiinde 10 aracın karıştığı kazada 12 kişi yaralandı. Kaza nedeniyle İstanbul Havalimanı istikametinde trafik yoğunluğu oluştu.",
-   "url": "https://www.ntv.com.tr/turkiye/kuzey-marmara-otoyolunda-zincirleme-kaza-yaralilar-var-1756587",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-21T16:24+03:00",
-   "sektor": true
-  },
-  {
-   "baslik": "Skandalların ardından, ABD Senatosu'ndan cinsel ilişki yasağı",
-   "ozet": "ABD Senatosu, Kongre'de uygunsuz davranışlar nedeniyle patlak veren bazı skandalların ardından, senatörler ve personel arasında cinsel ilişkiyi yasaklayan kural değişikliğini oy birliğiyle kabul etti.",
-   "url": "https://www.ntv.com.tr/dunya/skandallarin-ardindan-abd-senatosundan-cinsel-iliski-yasagi-1756595",
-   "kaynak": "NTV",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T16:20+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "İhracatçıdan rekabet gücü için uygun finansman çağrısı",
-   "ozet": "Güneydoğu Anadolu İhracatçı Birlikleri (GAİB) Koordinatör Başkanı Mete Akcan, döviz kurlarındaki artışın enflasyonun gerisinde kalması ve yüksek finansman maliyetlerinin ihracatçıların uluslararası pazarlardaki rekabet gücünü zayıflattığını",
-   "url": "https://www.bloomberght.com/ihracatcidan-rekabet-gucu-icin-uygun-finansman-cagrisi-3798391",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T16:19+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Sakarya'da 12,5 milyon liralık sahte oto yedek parçaları ele geçirildi",
-   "ozet": "Sakarya'da piyasaya sahte otomobil yedek parçaları sürdüğü belirlenen 2 şüphelinin yakalandığı operasyonda 12 milyon 500 bin liralık ürün ele geçirildi.",
-   "url": "https://www.aa.com.tr/tr/ekonomi/sakaryada-12-5-milyon-liralik-sahte-oto-yedek-parcalari-ele-gecirildi/4166076",
-   "kaynak": "AA",
-   "kategori": "ekonomi",
-   "zaman": "2026-12-21T16:18+03:00",
-   "sektor": true
-  },
-  {
-   "baslik": "Bundesbank'tan Çin uyarısı",
-   "ozet": "Almanya Merkez Bankası (Bundesbank), Çinli şirketlerin küresel pazarlarda artan rekabet gücünün son 15 yılda Alman mal ihracatının büyümesini belirgin şekilde yavaşlattığını bildirdi.",
-   "url": "https://www.bloomberght.com/bundesbank-tan-cin-uyarisi-3798389",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T16:18+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Bundesbank: Çin rekabeti Alman ihracatını önemli ölçüde yavaşlatıyor",
-   "ozet": "Almanya Merkez Bankası (Bundesbank), Çinli şirketlerin küresel pazarlarda artan rekabet gücünün son 15 yılda Alman mal ihracatının büyümesini belirgin şekilde yavaşlattığını bildirdi.",
-   "url": "https://www.aa.com.tr/tr/ekonomi/bundesbank-cin-rekabeti-alman-ihracatini-onemli-olcude-yavaslatiyor/4166075",
-   "kaynak": "AA",
-   "kategori": "ekonomi",
-   "zaman": "2026-12-21T16:15+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Çinli otomobil markaları, kota öncesi Avrupa satışlarını katladı",
-   "ozet": "Çinli otomobil markaları, AB'nin hibrit araçlara getirdiği sınırlamadan önce Avrupa'daki satışlarını ikiye katladı.",
-   "url": "https://www.bloomberght.com/cinli-otomobil-markalari-kota-oncesi-avrupa-satislarini-katladi-3798387",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T16:15+03:00",
-   "sektor": true
-  },
-  {
-   "baslik": "İsrail ile Fransa arasında \"Gazze ablukası\" tartışması",
-   "ozet": "İsrailli güvenlik yetkilileri, Fransa Dışişleri Bakanı Barrot'un Gazze Şeridi'ne girdiği ve bölgeye uygulanan ablukayı kırdığı yönündeki açıklamalarını yalanlayarak, Barrot'un Kerem Ebu Salim Sınır Kapısı'nın İsrail tarafında kaldığını öne ",
-   "url": "https://www.aa.com.tr/tr/dunya/israil-ile-fransa-arasinda-gazze-ablukasi-tartismasi/4166068",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T16:12+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Rusya'nın petrol üretimi 23 yıl öncesine döndü",
-   "ozet": "Rusya'nın ham petrol üretimi, Ukrayna'nın rafinerilere yönelik saldırıları nedeniyle yaklaşık çeyrek asrın en düşük seviyesine geriledi.",
-   "url": "https://www.bloomberght.com/rusya-nin-petrol-uretimi-23-yil-oncesine-dondu-3798385",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T15:59+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Ermenistan Başbakanı Paşinyan sosyal medyada nasıl fenomen oldu?",
-   "ozet": "Nikol Paşinyan, ABD'nin Miami kentinde düzenlenen G20 Zirvesi'nde sosyal medya hesabında kaldığı otel odasının videosundan dünya liderleriyle sohbet anlarına, paylaştığı çok sayıda içerikle gündem oldu.",
-   "url": "https://www.bbc.com/turkce/articles/cm366n2157zdo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Türkçe",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T15:55+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Hong Kong, kripto brokerlarına güvenlik önlemlerini karşılayamadıkları sürece para çekme işlemlerini durdurmalarını söyledi",
-   "ozet": "Bu adım, geçen yıl lisanslı kripto brokerlarında müşteri varlıklarının kaybına yol açan çok sayıda siber saldırının ardından geldi.",
-   "url": "https://cointelegraph-tr.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "kaynak": "Cointelegraph TR",
-   "kategori": "kripto",
-   "zaman": "2026-12-21T15:53+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "'Made in EU' konusunda yine uzlaşma sağlanamadı: Görüşmeler 2027'ye kaldı",
-   "ozet": "Türkiye'yi çok yakından ilgilendiren Made in EU düzenlemesi konusunda Avrupa Birliği (AB) ülkeleri arasındaki görüş ayrılıkları giderilemedi. AB Konseyi'nin ortak tutum belirlemesi için yapılan son toplantıdan da sonuç çıkmayınca görüşmeler",
-   "url": "https://www.bbc.com/turkce/articles/c8933pe0g1d6o?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Türkçe",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T15:44+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Dünyanın en zengin 20 ailesi",
-   "ozet": "Bloomberg'in Kasım 2026 verilerine dayanan araştırmasına göre, dünyanın en zengin 20 ailesinin toplam serveti 2,6 trilyon dolara ulaştı. İşte araştırmanın sonuçlarına göre dünyanın en zengin 20 ailesi...",
-   "url": "https://www.bloomberght.com/dunyanin-en-zengin-20-ailesi-3798384",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T15:44+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "IEA Başkanı Birol, 2027'de küresel enerji sektöründe siber güvenliğin öne çıkacağını belirtti",
-   "ozet": "Uluslararası Enerji Ajansı (IEA) Başkanı Fatih Birol, siber güvenliğin 2027'de küresel enerji sektörünün önemli gündem maddelerinden biri olacağını söyledi.",
-   "url": "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-2027de-kuresel-enerji-sektorunde-siber-guvenligin-one-cikacagini-belirtti/4166024",
-   "kaynak": "AA",
-   "kategori": "ekonomi",
-   "zaman": "2026-12-21T15:40+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Van'daki deprem ne anlama geliyor? \"15 yıldır biriken stres fayı kırdı\"",
-   "ozet": "Van'da meydana gelen 5,7 büyüklüğündeki depremin ardından artçı sarsıntılar sürüyor. Uzmanlar bu depremin 2011'de meydana gelen Van depreminin oluşturduğu stresin bir sonucu olduğuna işaret ediyor.",
-   "url": "https://www.ntv.com.tr/turkiye/galeri-vandaki-deprem-ne-anlama-geliyor-15-yildir-biriken-stres-fayi-kirdi-1756579",
-   "kaynak": "NTV",
-   "kategori": "turkiye",
-   "zaman": "2026-12-21T15:31+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "TBF Başkanı Türkoğlu, Dünya Basketbol Günü'nü kutladı",
-   "ozet": "Türkiye Basketbol Federasyonu (TBF) Başkanı Hidayet Türkoğlu, 21 Aralık Dünya Basketbol Günü için kutlama mesajı yayımladı.",
-   "url": "https://www.aa.com.tr/tr/spor/tbf-baskani-turkoglu-dunya-basketbol-gununu-kutladi/4166004",
-   "kaynak": "AA",
-   "kategori": "spor",
-   "zaman": "2026-12-21T15:25+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Coinbase ve Kakao Pay, Güney Kore wonu stablecoin işi için ortak oldu",
-   "ozet": "Coinbase ve Güney Koreli fintech şirketi Kakao Pay, won ile desteklenen bir stablecoin’i ve bunun küresel piyasalardaki erişimini genişletmenin yollarını araştırıyor.",
-   "url": "https://cointelegraph-tr.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "kaynak": "Cointelegraph TR",
-   "kategori": "kripto",
-   "zaman": "2026-12-21T15:14+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Otomotivde Ocak ayında yüzde 3'e varan fiyat artışı beklentisi",
-   "ozet": "Yüce Auto-Skoda Genel Müdürü Zafer Başar, otomotiv pazarının 2026'yı hafif ticari araçlarla birlikte 1 milyon-1 milyon 50 bin adet aralığında tamamlayabileceğini söyledi. Ocak ayında kampanyaların zayıflamasını bekleyen Başar, maliyet baskı",
-   "url": "https://www.bloomberght.com/otomotivde-ocak-ayinda-yuzde-3e-varan-fiyat-artisi-beklentisi-3798383",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T15:02+03:00",
-   "sektor": true
-  },
-  {
-   "baslik": "İTÜ'den Fatih Birol'a fahri doktor ünvanı",
-   "ozet": "İstanbul Teknik Üniversitesi (İTÜ), Uluslararası Enerji Ajansı (UEA) Başkanı Fatih Birol'a fahri doktor ünvanı verdi.",
-   "url": "https://www.bloomberght.com/itu-den-fatih-birol-a-fahri-doktor-unvani-3798382",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T14:58+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Kuzey Kore lideri Kim Jong Un'un konutlarındaki değişiklikler ne anlama geliyor?",
-   "ozet": "Uzmanlar BBC'ye verdikleri demeçte, tadilatların zamanlamasının ve biçiminin \"alışılmadık\" olduğunu söylüyor.",
-   "url": "https://www.bbc.com/turkce/articles/cmewwlge2k2yo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Türkçe",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T14:56+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Trabzonspor'da Ernest Muçi, Kocaelispor maçı kadrosunda yer almayacak",
-   "ozet": "Ernest Muçi'nin akut viral üst solunum yolu enfeksiyonu nedeniyle Trendyol Süper Lig'in 16. haftasında bugün oynanacak Kocaelispor maçının kadrosunda bulunmayacağı bildirildi.",
-   "url": "https://www.aa.com.tr/tr/spor/trabzonsporda-ernest-muci-kocaelispor-maci-kadrosunda-yer-almayacak/4165933",
-   "kaynak": "AA",
-   "kategori": "spor",
-   "zaman": "2026-12-21T14:55+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Sırbistan'da seçim sonrası yolsuzluk soruşturması. Eski başbakan gözaltında",
-   "ozet": "Sırbistan polisi, eski Başbakan Milos Vucevic ve sekiz şüpheliyi görevi kötüye kullanma, kara para aklama ve vergi kaçırma suçlamalarıyla gözaltına aldı.",
-   "url": "https://www.ntv.com.tr/dunya/sirbistanda-secim-sonrasi-yolsuzluk-sorusturmasi-eski-basbakan-gozaltinda-1756576",
-   "kaynak": "NTV",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T14:34+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "İsrail'de eski bakandan, Netanyahu'nun \"kışkırtıcılık\" suçlamasıyla tutuklanması çağrısı",
-   "ozet": "Eski İsrail Genelkurmay Başkanı ve Savunma Bakanı Moşe Yaalon, eski Başbakan Binyamin Netanyahu'nun nefret söylemi ve şiddeti kışkırtma suçlamasıyla tutuklanması çağrısı yaptı.",
-   "url": "https://www.ntv.com.tr/dunya/israilde-eski-bakandan-netanyahunun-kiskirticilik-suclamasiyla-tutuklanmasi-cagrisi-1756574",
-   "kaynak": "NTV",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T14:34+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Altında yatay seyir",
-   "ozet": "Geçen haftayı düşüşle kapatan altın Çarşamba günü açıklanacak ABD enflasyon verileri öncesi dolardaki rallinin hız kesmesinin ardından yatay bir seyirle yeni haftaya girdi.",
-   "url": "https://www.bloomberght.com/altinda-yatay-seyir-3798381",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T14:27+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Vodafone'dan 20 yılda Türkiye ekonomisine 3,5 trilyon liralık katkı",
-   "ozet": "Vodafone, son 20 yılda Türkiye ekonomisine reel olarak 3,5 trilyon liralık Gayri Safi Yurt İçi Hasıla (GSYH) katkısı sağlarken toplam yatırımının reel değerini 630 milyar liraya çıkardı.",
-   "url": "https://www.aa.com.tr/tr/ekonomi/vodafonedan-20-yilda-turkiye-ekonomisine-3-5-trilyon-liralik-katki/4165862",
-   "kaynak": "AA",
-   "kategori": "ekonomi",
-   "zaman": "2026-12-21T13:57+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "\"Made in EU\" düzenlemesinde yine uzlaşı çıkmadı",
-   "ozet": "Avrupa Birliği ülkelerinin geçen hafta uzlaşma sağlayamadığı “Made in EU” düzenlemesi için gözler bugün Brüksel'deydi ama yine uzlaşı çıkmadı. Görüşmeler 13 Ocak 2027'ye ertelendi.",
-   "url": "https://www.ntv.com.tr/dunya/made-in-eu-duzenlemesinde-yine-uzlasi-cikmadi-1756510",
-   "kaynak": "NTV",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T13:52+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "ABD Senatosu SEC ve CFTC’ye dört yeni komiseri onayladı",
-   "ozet": "ABD Senatosu, SEC ve CFTC’ye dört yeni atamayı onaylayarak CFTC Başkanı Michael Selig’in kurumun görevdeki tek komiseri olduğu dönemi sona erdirdi.",
-   "url": "https://cointelegraph-tr.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "kaynak": "Cointelegraph TR",
-   "kategori": "kripto",
-   "zaman": "2026-12-21T13:32+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Bakan Işıkhan ve Türk-İş'ten asgari ücret açıklaması",
-   "ozet": "Türk-İş Başkanı Ergün Atalay, Bakan Işıkhan'ın ziyareti sonrasında yaptığı açıklamada, asgari ücret konusunda aynı noktada olduklarını söyledi.",
-   "url": "https://www.bloomberght.com/bakan-isikhan-ve-turk-is-ten-asgari-ucret-aciklamasi-3798379",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T13:31+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Vodafone'un Türkiye'de 20 yıllık yatırımı 630 milyar liraya ulaştı",
-   "ozet": "Türkiye'de 20 yılı geride bırakan Vodafone'un bu dönemde yaptığı yatırımların reel değeri 630 milyar liraya, Türkiye ekonomisine katkısı ise 3,5 trilyon liraya ulaştı. Şirketin 20 yıllık performansının değerlendirildiği toplantı, aynı zaman",
-   "url": "https://www.bloomberght.com/vodafoneun-turkiyede-20-yillik-yatirimi-630-milyar-liraya-ulasti-3798376",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T13:27+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Uzlaşma sağlanamadı, \"Made in Europe\" 2027'ye kaldı",
-   "ozet": "Avrupa Birliği'nin (AB) 27 üyesi, kamuoyunda \"Made in Europe\" olarak bilinen Sanayi Hızlandırma Yasası (IAA) ile otomobil ve hafif ticari araçların karbon emisyon standartlarına ilişkin düzenlemelerde uzlaşamadı.",
-   "url": "https://www.bloomberght.com/made-in-europe-duzenlemesi-2027-ye-kaldi-3798375",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T13:12+03:00",
-   "sektor": true
-  },
-  {
-   "baslik": "AB'de \"Made in Europe\" ve otomotiv emisyon düzenlemeleri 2027'ye kaldı",
-   "ozet": "Avrupa Birliği'nin (AB) 27 üyesi, kamuoyunda \"Made in Europe\" olarak bilinen Sanayi Hızlandırma Yasası (IAA) ile otomobil ve hafif ticari araçların karbon emisyon standartlarına ilişkin düzenlemelerde uzlaşamadı.",
-   "url": "https://www.aa.com.tr/tr/ekonomi/abde-made-in-europe-ve-otomotiv-emisyon-duzenlemeleri-2027ye-kaldi/4165809",
-   "kaynak": "AA",
-   "kategori": "finans",
-   "zaman": "2026-12-21T13:08+03:00",
-   "sektor": true
-  },
-  {
-   "baslik": "BETAM: İkinci el otomobilde fiyatlar Kasım'da yatay seyretti",
-   "ozet": "Sahibinden.com, Bahçeşehir Üniversitesi Ekonomik ve Toplumsal Araştırmalar Merkezi'nin (BETAM) hazırladığı \"Otomobil Piyasası Görünümü\" raporuna göre ikinci el otomobilde fiyatlar Kasım'da yatay seyretti.",
-   "url": "https://www.bloomberght.com/betam-ikinci-el-otomobilde-fiyatlar-kasim-da-yatay-seyretti-3798374",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T13:07+03:00",
-   "sektor": true
-  },
-  {
-   "baslik": "Almanya'da zorlu ekonomik koşulların etkisiyle ikinci el pazarının 20 milyar avroya ulaşması bekleniyor",
-   "ozet": "Almanya Perakendeciler Birliğince (HDE), Almanya'da zorlu ekonomik koşulların etkisiyle ikinci el eşya ticaretindeki toplam satış hacminin bu yıl yaklaşık 20 milyar avroya ulaşmasının beklendiği bildirildi.",
-   "url": "https://www.aa.com.tr/tr/ekonomi/almanyada-zorlu-ekonomik-kosullarin-etkisiyle-ikinci-el-pazarinin-20-milyar-avroya-ulasmasi-bekleniyor/4165782",
-   "kaynak": "AA",
-   "kategori": "ekonomi",
-   "zaman": "2026-12-21T12:45+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Arca Çorum FK, Süper Lig'de çıktığı son 6 maçını kaybetti",
-   "ozet": "Arca Çorum FK, Trendyol Süper Lig'de çıktığı son 6 maçında puan alamadı.",
-   "url": "https://www.aa.com.tr/tr/spor/arca-corum-fk-super-ligde-ciktigi-son-6-macini-kaybetti/4165764",
-   "kaynak": "AA",
-   "kategori": "spor",
-   "zaman": "2026-12-21T12:34+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Türkiye'nin 11 aylık makine ihracatı 26 milyar dolara yükseldi",
-   "ozet": "Türkiye'nin makine ihracatı, yılın 11 ayında 2025'in aynı dönemine göre yüzde 1,1 artışla 26 milyar dolara ulaşarak rekor kırdı.",
-   "url": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-11-aylik-makine-ihracati-26-milyar-dolara-yukseldi/4165762",
-   "kaynak": "AA",
-   "kategori": "finans",
-   "zaman": "2026-12-21T12:31+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "ABD Senatosu'ndan Nvidia'ya fren. Çip ihracatına yeni kısıtlamalar",
-   "ozet": "ABD Senatosu, Nvidia ve CEO'su Jensen Huang hakkındaki iddiaların beraberinde gelişmiş yapay zeka çiplerinin Çin ve \"endişe kaynağı\" sayılan diğer ülkelere ihracatını kısıtlayan tasarıyı geçirdi.",
-   "url": "https://www.ntv.com.tr/dunya/abd-senatosundan-nvidiaya-fren-cip-ihracatina-yeni-kisitlamalar-1756551",
-   "kaynak": "NTV",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T12:16+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "AB'nin düşünce kuruluşundan Türkiye'nin stratejik gücüne vurgu",
-   "ozet": "Avrupa Birliği'nin (AB) Paris merkezli düşünce kuruluşu AB Güvenlik Çalışmaları Enstitüsünün (EUISS) araştırmasında, Türkiye'nin Afrika, Orta Doğu ve Körfez'deki stratejik gücü vurgulandı.",
-   "url": "https://www.ntv.com.tr/dunya/abnin-dusunce-kurulusundan-turkiyenin-stratejik-gucune-vurgu-1756546",
-   "kaynak": "NTV",
-   "kategori": "dunya",
-   "zaman": "2026-12-21T12:15+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Almanya'da şirketler istihdam azaltmayı planlıyor",
-   "ozet": "Almanya'da Ekonomi Araştırma Enstitüsü (Ifo), ekonomideki toparlanma işaretlerine rağmen başta otomotiv sektörü olmak üzere şirketlerin istihdam azaltmayı planladığını bildirdi.",
-   "url": "https://www.bloomberght.com/almanya-da-sirketler-istihdam-azaltmayi-planliyor-3798362",
-   "kaynak": "Bloomberg HT",
-   "kategori": "finans",
-   "zaman": "2026-12-21T12:03+03:00",
-   "sektor": true
-  },
-  {
-   "baslik": "Almanya'da şirketler ekonomik toparlanmaya rağmen istihdamı azaltmayı planlıyor",
-   "ozet": "Almanya'da Ekonomi Araştırma Enstitüsü (Ifo), ekonomideki toparlanma işaretlerine rağmen başta otomotiv sektörü olmak üzere şirketlerin istihdam azaltmayı planladığını bildirdi.",
-   "url": "https://www.aa.com.tr/tr/ekonomi/almanyada-sirketler-ekonomik-toparlanmaya-ragmen-istihdami-azaltmayi-planliyor/4165731",
-   "kaynak": "AA",
-   "kategori": "ekonomi",
-   "zaman": "2026-12-21T12:02+03:00",
-   "sektor": true
-  },
-  {
-   "baslik": "Bitget Avusturya’da MiCA lisansını aldı, Avrupa’da genişlemeyi hedefliyor",
-   "ozet": "Bitget, Avusturya’da düzenleyici onayı aldı ve düzenleyici pasaportlama sürecini tamamladıktan sonra Avrupa Ekonomik Alanı genelinde kripto alım satım hizmetlerini sunmayı planlıyor.",
-   "url": "https://cointelegraph-tr.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "kaynak": "Cointelegraph TR",
-   "kategori": "kripto",
-   "zaman": "2026-12-21T12:00+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "İnşaat müteahhitlerinden İstanbul'un kentsel dönüşümü için \"rezerv yapı alanı\" talebi",
-   "ozet": "İnşaat Müteahhitleri Konfederasyonu (İMKON), İstanbul'da yerinde dönüştürülemeyen riskli yapıların, Kanal İstanbul Projesi çevresinde kentsel dönüşüm amaçlı \"rezerv yapı alanı\" olarak tahsis edilmesi gerektiğini bildirdi.",
-   "url": "https://www.aa.com.tr/tr/ekonomi/insaat-muteahhitlerinden-istanbulun-kentsel-donusumu-icin-rezerv-yapi-alani-talebi/4165714",
-   "kaynak": "AA",
-   "kategori": "ekonomi",
-   "zaman": "2026-12-21T11:52+03:00",
    "sektor": false
   }
  ],
