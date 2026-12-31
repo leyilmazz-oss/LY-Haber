@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T01:44+03:00",
+ "guncelleme": "2026-12-31T06:39+03:00",
  "piyasa": [
   {
    "ad": "BIST 100",
@@ -9,38 +9,38 @@
   },
   {
    "ad": "Dolar/TL",
-   "deger": "51,71",
-   "degisim": "+%0,19",
+   "deger": "51,78",
+   "degisim": "+%0,25",
    "yon": "up"
   },
   {
    "ad": "Euro/TL",
-   "deger": "54,82",
-   "degisim": "−%0,50",
+   "deger": "54,92",
+   "degisim": "−%0,66",
    "yon": "down"
   },
   {
    "ad": "Gram altın",
-   "deger": "5.881 ₺",
-   "degisim": "−%2,26",
+   "deger": "5.960 ₺",
+   "degisim": "−%1,06",
    "yon": "down"
   },
   {
    "ad": "Brent",
-   "deger": "85,44 $",
-   "degisim": "−%5,75",
+   "deger": "86,97 $",
+   "degisim": "−%4,06",
    "yon": "down"
   },
   {
    "ad": "Bitcoin",
-   "deger": "49.765 $",
-   "degisim": "+%3,57",
+   "deger": "50.923 $",
+   "degisim": "+%5,91",
    "yon": "up"
   },
   {
    "ad": "Ethereum",
-   "deger": "1.585 $",
-   "degisim": "+%3,19",
+   "deger": "1.643 $",
+   "degisim": "+%6,46",
    "yon": "up"
   }
  ],
@@ -51,7 +51,88 @@
    "url": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-31-aralik-2026-1758048",
    "kaynak": "NTV",
    "kategori": "turkiye",
-   "zaman": "2026-12-31T01:30+03:00",
+   "zaman": "2026-12-31T06:30+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Ekvador'da askeri uçak düştü",
+   "ozet": "Ekvador ordusuna ait küçük bir uçak, Mariscal La Mar Havalimanı'na acil iniş yaparken pistten çıkıp düştü. İlk belirlemelere göre 3 kişi sağ kurtuldu.",
+   "url": "https://www.ntv.com.tr/dunya/ekvadorda-askeri-ucak-dustu-1758060",
+   "kaynak": "NTV",
+   "kategori": "dunya",
+   "zaman": "2026-12-31T05:51+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Bitcoin kısa süreliğine 51.000 doların üzerine çıktı; 350 milyon dolarlık BTC short pozisyonu tasfiye edildi",
+   "ozet": "Bitcoin’in perşembe günkü erken saatlerdeki rallisi, kuantum güvenliğine ilişkin gelişmeler ve Fed’in şahin tutanaklarının yayımlanmasının ortasında gerçekleşti.",
+   "url": "https://cointelegraph-tr.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "kaynak": "Cointelegraph TR",
+   "kategori": "kripto",
+   "zaman": "2026-12-31T05:14+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Sudan'da Al Jazeera kameramanı İHA saldırısında hayatını kaybetti",
+   "ozet": "Al Jazeera kameramanı Ettayyib Hasan'ın, ordu ile Hızlı Destek Kuvvetleri (HDK) arasında çatışmaların sürdüğü Sudan'da insansız hava aracı (İHA) saldırısında hayatını kaybettiği bildirildi.",
+   "url": "https://www.aa.com.tr/tr/dunya/sudanda-al-jazeera-kameramani-iha-saldirisinda-hayatini-kaybetti/4176355",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-31T04:47+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Arap Koalisyonu: Husilerin Suudi Arabistan’a gönderdiği balistik füze imha edildi",
+   "ozet": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, İran destekli Husilerin Suudi Arabistan topraklarına gönderdiği balistik füzeyi imha ettiğini duyurdu.",
+   "url": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistan-a-gonderdigi-balistik-fuze-imha-edildi/4176354",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-31T04:27+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Adalet Bakanı Akın Gürlek: 1000 hakim ve savcı yardımcısını yargı teşkilatımıza kazandıracağız",
+   "ozet": "Adalet Bakanı Akın Gürlek, 1000 hakim ve savcı yardımcısı alımına ilişkin sınav ilanını yayımladıklarını bildirdi.",
+   "url": "https://www.aa.com.tr/tr/gundem/adalet-bakani-akin-gurlek-1000-hakim-ve-savci-yardimcisini-yargi-teskilatimiza-kazandiracagiz/4176346",
+   "kaynak": "AA",
+   "kategori": "gundem",
+   "zaman": "2026-12-31T02:31+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "ABD kurumları, yapay zeka ilerlemeleri karşısında risk altındaki kriptografik algoritmaları açıkladı",
+   "ozet": "Kriptografi profesörü Matthew Green, uyarının Ethereum’un kuantuma dayanıklı doğrulayıcı imzalarına geçiş planının aciliyetini pekiştirdiğini söylüyor.",
+   "url": "https://cointelegraph-tr.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "kaynak": "Cointelegraph TR",
+   "kategori": "kripto",
+   "zaman": "2026-12-31T02:26+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "Ukrayna-Rusya 700 savaş esirini takas etti, ikinci ateşkes başladı",
+   "ozet": "Rusya ve Ukrayna 30 Aralık Çarşamba günü karşılıklı 350'şer savaş esirini takas ederken, taraflar arasındaki ikinci 48 saatlik ateşkes başladı. Ateşkesin 1 Ocak akşamına kadar sürmesi bekleniyor.",
+   "url": "https://www.bbc.com/turkce/articles/c6x2208lxlygo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Türkçe",
+   "kategori": "dunya",
+   "zaman": "2026-12-31T02:19+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "İmralı'da Öcalan koordinatörlüğündeki kurulda kimler var, nasıl çalışacak?",
+   "ozet": "PKK lideri Abdullah Öcalan koordinatörlüğünde kurulduğu duyurulan Barış ve Demokratik Toplum Koordinasyonu'nun üyeleri ve süreçte üstleneceği görevler netleşmeye başladı.",
+   "url": "https://www.bbc.com/turkce/articles/c3qjj4l2lp7zo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Türkçe",
+   "kategori": "dunya",
+   "zaman": "2026-12-31T02:06+03:00",
+   "sektor": false
+  },
+  {
+   "baslik": "ABD: Türkiye'nin S-400 kararı, F-35 için işbirliğinin önünü açabilir",
+   "ozet": "ABD Dışişleri Bakanlığı, Türkiye'nin S-400 hava savunma sistemlerine ilişkin kararını memnuniyetle karşıladıklarını açıkladı.",
+   "url": "https://www.ntv.com.tr/dunya/abdden-turkiyenin-s-400-kararina-ilk-tepki-f-35-isbirliginin-onunu-acabilir-1758043",
+   "kaynak": "NTV",
+   "kategori": "dunya",
+   "zaman": "2026-12-31T01:47+03:00",
    "sektor": false
   },
   {
@@ -107,15 +188,6 @@
    "kategori": "turkiye",
    "zaman": "2026-12-31T00:56+03:00",
    "sektor": true
-  },
-  {
-   "baslik": "Ukrayna-Rusya 700 savaş esirini takas etti, ikinci ateşkes başladı",
-   "ozet": "Rusya ve Ukrayna 30 Aralık Çarşamba günü karşılıklı 350'şer savaş esirini takas ederken, taraflar arasındaki ikinci 48 saatlik ateşkes başladı. Ateşkesin 1 Ocak akşamına kadar sürmesi bekleniyor.",
-   "url": "https://www.bbc.com/turkce/articles/c6x2208lxlygo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Türkçe",
-   "kategori": "dunya",
-   "zaman": "2026-12-31T00:52+03:00",
-   "sektor": false
   },
   {
    "baslik": "Fed yetkilileri daha büyük faiz artırımlarını gündeme getiriyor",
@@ -286,15 +358,6 @@
    "kaynak": "Bloomberg HT",
    "kategori": "finans",
    "zaman": "2026-12-30T22:56+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "ABD: Türkiye'nin S-400 kararı, F-35 için işbirliğinin önünü açabilir",
-   "ozet": "ABD Dışişleri Bakanlığı, Türkiye'nin S-400 hava savunma sistemlerine ilişkin kararını memnuniyetle karşıladıklarını açıkladı.",
-   "url": "https://www.ntv.com.tr/dunya/abdden-turkiyenin-s-400-kararina-ilk-tepki-f-35-isbirliginin-onunu-acabilir-1758043",
-   "kaynak": "NTV",
-   "kategori": "dunya",
-   "zaman": "2026-12-30T22:53+03:00",
    "sektor": false
   },
   {
@@ -514,15 +577,6 @@
    "sektor": false
   },
   {
-   "baslik": "Cumhurbaşkanı Erdoğan'dan kızı vefat eden Ahmet Türk'e başsağlığı dileği",
-   "ozet": "Cumhurbaşkanı Erdoğan, kızı vefat eden Mardin Büyükşehir Belediye Başkanı Ahmet Türk'le telefonda görüşerek taziyelerini bildirdi.",
-   "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-kizi-vefat-eden-ahmet-turke-bassagligi-dilegi/4176139",
-   "kaynak": "AA",
-   "kategori": "gundem",
-   "zaman": "2026-12-30T20:21+03:00",
-   "sektor": false
-  },
-  {
    "baslik": "Küresel bankalar siber güvenlik önlemlerini artırıyor",
    "ozet": "Dünya genelinde bankalar, finansal hizmetlerde aksamalara yol açan yapay zeka destekli siber saldırıların ardından güvenlik önlemlerini artırırken, düzenleyici kurumlar da denetimlerini sıkılaştırıyor.",
    "url": "https://www.bloomberght.com/kuresel-bankalar-siber-guvenlik-onlemlerini-artiriyor-3799266",
@@ -545,7 +599,7 @@
    "ozet": "Trendyol Süper Lig ekiplerinden Gençlerbirliği, 31 yaşındaki orta saha oyuncusu Morten Bjorlo ile anlaştı.",
    "url": "https://www.aa.com.tr/tr/spor/genclerbirliginden-orta-sahaya-transfer/4176134",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "spor",
    "zaman": "2026-12-30T20:17+03:00",
    "sektor": false
   },
@@ -563,7 +617,7 @@
    "ozet": "Ortak Liste, FIFA'dan Beitar Jerusalem taraftarlarının Filistinlilere yönelik ırkçı sloganlarının soruşturulmasını ve sorumlu kulübe caydırıcı yaptırımlar uygulamasını istedi.",
    "url": "https://www.aa.com.tr/tr/dunya/israilde-ortak-liste-israilli-taraftarlarin-filistinlilere-yonelik-irkci-sloganlarini-fifaya-sikayet-etti/4176126",
    "kaynak": "AA",
-   "kategori": "gundem",
+   "kategori": "dunya",
    "zaman": "2026-12-30T20:02+03:00",
    "sektor": false
   },
@@ -745,15 +799,6 @@
    "kaynak": "AA",
    "kategori": "dunya",
    "zaman": "2026-12-30T18:00+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "İmralı'da Öcalan koordinatörlüğündeki kurulda kimler var, nasıl çalışacak?",
-   "ozet": "PKK lideri Abdullah Öcalan koordinatörlüğünde kurulduğu duyurulan Barış ve Demokratik Toplum Koordinasyonu'nun üyeleri ve süreçte üstleneceği görevler netleşmeye başladı.",
-   "url": "https://www.bbc.com/turkce/articles/c3qjj4l2lp7zo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Türkçe",
-   "kategori": "dunya",
-   "zaman": "2026-12-30T17:53+03:00",
    "sektor": false
   },
   {
@@ -988,24 +1033,6 @@
    "kaynak": "AA",
    "kategori": "dunya",
    "zaman": "2026-12-30T15:31+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Irak'ta tüm sınır kapılarının merkezi hükümet tarafından yönetileceği açıklandı",
-   "ozet": "Irak'ta Başbakan Ali ez-Zeydi'nin yolsuzlukla mücadele, petrol kaçakçılığını önleme ve silahları devlet kontrolüne alma politikaları kapsamında tüm sınır kapılarını merkezi hükümete bağlı Sınır Kapıları Kurumunun yöneteceği bildirildi.",
-   "url": "https://www.aa.com.tr/tr/dunya/irakta-tum-sinir-kapilarinin-merkezi-hukumet-tarafindan-yonetilecegi-aciklandi/4175813",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-30T15:25+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "Belçika ve Hollanda'daki bankalardan çevrim içi hizmetlerde kısıtlama",
-   "ozet": "Belçika ve Hollanda'daki bankalar, yapay zeka destekli siber saldırılara karşı önlem amacıyla çevrim içi erişim kısıtlamalarını sürdürüyor.",
-   "url": "https://www.aa.com.tr/tr/dunya/belcika-ve-hollandadaki-bankalardan-cevrim-ici-hizmetlerde-kisitlama/4175812",
-   "kaynak": "AA",
-   "kategori": "dunya",
-   "zaman": "2026-12-30T15:24+03:00",
    "sektor": false
   },
   {
@@ -1366,33 +1393,6 @@
    "kaynak": "NTV",
    "kategori": "dunya",
    "zaman": "2026-12-30T11:28+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "İnşaat sektörü 2027'ye temkinli iyimserlikle bakıyor",
-   "ozet": "İnşaat Müteahhitleri Sanayicileri ve İş İnsanları Federasyonu Başkanı Şeref Demir, 2027 yılına temkinli bir iyimserlikle baktıklarını belirterek, ekonomik dengelenmenin üretim ve yatırım ortamına daha güçlü yansımasını beklediklerini söyled",
-   "url": "https://www.aa.com.tr/tr/ekonomi/insaat-sektoru-2027ye-temkinli-iyimserlikle-bakiyor/4175483",
-   "kaynak": "AA",
-   "kategori": "ekonomi",
-   "zaman": "2026-12-30T11:24+03:00",
-   "sektor": false
-  },
-  {
-   "baslik": "FIA Başkanı Ben Sulayem, Cumhurbaşkanı Erdoğan'a verdiği Formula 1 sözünü tuttu",
-   "ozet": "Uluslararası Otomobil Federasyonu (FIA) Başkanı Mohammed Ben Sulayem, Türkiye Grand Prix'sinin Formula 1 takvimine yeniden dahil edilmesiyle Cumhurbaşkanı Recep Tayyip Erdoğan'a verdiği sözü yerine getirdiğini söyledi.",
-   "url": "https://www.aa.com.tr/tr/spor/fia-baskani-ben-sulayem-cumhurbaskani-erdogana-verdigi-formula-1-sozunu-tuttu/4175478",
-   "kaynak": "AA",
-   "kategori": "spor",
-   "zaman": "2026-12-30T11:21+03:00",
-   "sektor": true
-  },
-  {
-   "baslik": "\"Osimhen\" ve \"Salah\"ın örgü oyuncakları kadınların gelir kapısı oldu",
-   "ozet": "Ordu'da ev hanımları, Galatasaray'ın yıldız futbolcusu Victor Osimhen ve Trabzonspor'un Mısırlı oyuncusu Muhammed Salah'ın da aralarında bulunduğu örgü bebekler üreterek aile ekonomilerine katkı sağlıyor.",
-   "url": "https://www.aa.com.tr/tr/spor/osimhen-ve-salahin-orgu-oyuncaklari-kadinlarin-gelir-kapisi-oldu/4175468",
-   "kaynak": "AA",
-   "kategori": "spor",
-   "zaman": "2026-12-30T11:15+03:00",
    "sektor": false
   }
  ],
